@@ -12,7 +12,7 @@ A release:
 2. stamps `generated` (today, UTC) and `revision` (1 on a new day, else the
    last release's plus 1), so readers see it as newer;
 3. runs every check of tools/check.py, against the last release too;
-4. writes exercises.txt (one exercise per line, endurance left out);
+4. writes exercises.txt (one exercise per line, endurance and retired left out);
 5. turns CHANGELOG.md's "Unreleased" notes into the release's entry, with
    the ids added, retired and renamed and the facts changed (measure,
    per_side, implements);
@@ -31,11 +31,11 @@ import lists
 
 FACTS = ("measure", "per_side", "implements")
 TXT_HEADER = [
-    "# Cadence exercise library, {generated}: {count} exercises.",
-    "# For writing Cadence strength workouts: https://wavio.co/cadence/strength-format/",
+    "# Exercise list, {generated}: {count} exercises.",
+    "# Strength workouts that name these ids: https://wavio.co/cadence/strength-format/",
     "# Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.",
     "# {licence}",
-    "# Full entries (how-tos, muscles, equipment, alternatives): https://wavio.co/cadence/exercises.json",
+    "# Full entries (how-tos, muscles, equipment, alternatives): https://wavio.co/exercises/exercises.json",
 ]
 
 
@@ -53,8 +53,8 @@ def stamp(previous, day):
 
 
 def txt(lib):
-    """exercises.txt: the list one per line, endurance left out."""
-    exercises = [e for e in lib["exercises"] if e.get("category") != "endurance"]
+    """exercises.txt: the list one per line, endurance and retired left out."""
+    exercises = [e for e in lib["exercises"] if e.get("category") != "endurance" and not e.get("retired")]
     lines = []
     for e in exercises:
         flags = " ".join(f for f in ("per_side" if e.get("per_side") else None,

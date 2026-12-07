@@ -18,6 +18,8 @@ LIB = {
         {"id": "dumbbell-press", "name": "Bench Press (Dumbbell)", "category": "chest", "measure": "weight_reps",
          "per_side": False, "implements": 2},
         {"id": "both", "name": "Both", "category": "legs", "measure": "reps", "per_side": True, "implements": 2},
+        {"id": "old-press", "name": "Old Press (Barbell)", "category": "chest", "measure": "weight_reps",
+         "per_side": False, "retired": True},
         {"id": "run", "name": "Run", "category": "endurance", "measure": "distance_time", "per_side": False},
     ],
 }
@@ -37,14 +39,14 @@ class Revision(unittest.TestCase):
 
 
 class Text(unittest.TestCase):
-    def test_the_sites_format(self):
-        # The lines wavio.co/cadence/exercises.txt (exercises.txt.ts) writes for the same list.
+    def test_one_per_line_without_endurance_or_retired(self):
+        # The site's exercises.txt layout; endurance and retired entries left out.
         expected = "\n".join([
-            "# Cadence exercise library, 2026-12-08: 4 exercises.",
-            "# For writing Cadence strength workouts: https://wavio.co/cadence/strength-format/",
+            "# Exercise list, 2026-12-08: 4 exercises.",
+            "# Strength workouts that name these ids: https://wavio.co/cadence/strength-format/",
             "# Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.",
             "# Licence line.",
-            "# Full entries (how-tos, muscles, equipment, alternatives): https://wavio.co/cadence/exercises.json",
+            "# Full entries (how-tos, muscles, equipment, alternatives): https://wavio.co/exercises/exercises.json",
             "bench-press\tBench Press (Barbell)\tchest\tweight_reps\t",
             "dumbbell-row\tSingle-Arm Row (Dumbbell)\tback\tweight_reps\tper_side",
             "dumbbell-press\tBench Press (Dumbbell)\tchest\tweight_reps\timplements=2",

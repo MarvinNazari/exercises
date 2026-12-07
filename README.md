@@ -1,6 +1,6 @@
 # Exercise list
 
-A list of 770 strength, mobility and conditioning exercises in one JSON file, each with a stable id,
+A list of strength, mobility and conditioning exercises in one JSON file, each with a stable id,
 a name, its muscles, equipment, how a set is measured, a short how-to and the exercises that can
 stand in for it. It is maintained by Wavio, used by [Cadence](https://wavio.co/cadence), and free to
 use under CC BY-SA 4.0.
@@ -8,7 +8,7 @@ use under CC BY-SA 4.0.
 - [exercises.json](https://wavio.co/exercises/exercises.json): the list.
 - [exercises.txt](https://wavio.co/exercises/exercises.txt): one exercise per line (id, name,
   category, measure, and `per_side` or `implements=2`), small enough for a language model's prompt.
-  Endurance sessions are left out.
+  Endurance sessions and retired exercises are left out.
 - [exercises.schema.json](https://wavio.co/exercises/exercises.schema.json): the JSON Schema, one
   for every format.
 - [CHANGELOG.md](CHANGELOG.md): what each release added, retired, renamed or changed.
