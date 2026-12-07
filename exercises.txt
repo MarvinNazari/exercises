@@ -1,8 +1,8 @@
-# Cadence exercise library, 2026-11-26: 758 exercises.
-# For writing Cadence strength workouts: https://wavio.co/cadence/strength-format/
+# Exercise list, 2026-12-07: 749 exercises.
+# Strength workouts that name these ids: https://wavio.co/cadence/strength-format/
 # Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.
 # Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.
-# Full entries (how-tos, muscles, equipment, alternatives): https://wavio.co/cadence/exercises.json
+# Full entries (how-tos, muscles, equipment, alternatives): https://wavio.co/exercises/exercises.json
 1-2-kneeling-thoracic-rotation	Half-Kneeling Thoracic Rotation	abs	reps	per_side
 1-arm-half-kneeling-lat-pulldown	Half-Kneeling Single-Arm Lat Pulldown (Cable)	back	weight_reps	per_side
 1-leg-box-squat	Single-Leg Box Squat	legs	reps	per_side
@@ -186,7 +186,6 @@ crunches-on-machine	Crunch (Machine)	abs	weight_reps
 crunches-with-cable	Crunch (Cable)	abs	weight_reps	
 crunches-with-legs-up	Vertical Leg Crunch	abs	reps	
 cuban-press	Cuban Press (Dumbbell)	shoulders	weight_reps	implements=2
-curl-with-kettlebell-two-hands	Bicep Curl (Kettlebell)	arms	weight_reps	
 curl-with-shoulder-elevated	High-Elbow Curl (Dumbbell)	arms	weight_reps	per_side
 deadbug	Dead Bug	abs	reps	per_side
 deadlifts	Deadlift (Barbell)	legs	weight_reps	
@@ -201,7 +200,6 @@ diamond-push-ups	Diamond Push-Up	arms	reps
 dips	Dip	chest	reps	
 doorway-pectoral-stretch	Doorway Chest Stretch	chest	time	per_side
 double-kettlebell-clean-and-press	Double Clean and Press (Kettlebell)	shoulders	weight_reps	implements=2
-double-kettlebell-front-squat	Front Squat (Kettlebell)	legs	weight_reps	implements=2
 double-leg-abdominal-press	Double-Leg Abdominal Press	abs	time	
 double-leg-calf-raise	Calf Raise	calves	reps	
 drag-pushdown	Drag Pushdown (Cable)	arms	weight_reps	
@@ -377,13 +375,9 @@ jumping-pull-up	Jumping Pull-Up	back	reps
 kegel-exercise	Kegel	abs	time	
 kelso-shrugs	Kelso Shrug (Barbell)	back	weight_reps	
 kettlebell-deadlifts	Deadlift (Kettlebell)	legs	weight_reps	
-kettlebell-goblet-squat	Goblet Squat (Kettlebell)	legs	weight_reps	
 kettlebell-high-knee-march	High Knee March (Kettlebell)	legs	weight_reps	per_side
-kettlebell-one-legged-deadlift	Single-Leg Deadlift (Kettlebell)	legs	weight_reps	per_side
-kettlebell-sumo-deadlift	Sumo Deadlift (Kettlebell)	legs	weight_reps	
 kettlebell-sumo-high-pull	Sumo High Pull (Kettlebell)	back	weight_reps	
 kettlebell-swing	Swing (Kettlebell)	legs	weight_reps	
-kettlebell-thruster	Thruster (Kettlebell)	legs	weight_reps	implements=2
 kettlebell-tibialis-raise	Tibialis Raise (Kettlebell)	calves	weight_reps	per_side
 kettlebell-windmill	Windmill (Kettlebell)	abs	weight_reps	per_side
 kettlebell-wrist-turnover	Wrist Turnover (Kettlebell)	arms	weight_reps	per_side
@@ -600,8 +594,6 @@ single-arm-cable-pushdown	Single-Arm Triceps Pushdown (Cable)	arms	weight_reps	p
 single-arm-cable-row-with-rotation-floor	Half-Kneeling Rotating Row (Cable)	back	weight_reps	per_side
 single-arm-dumbbell-shoulder-press	Single-Arm Shoulder Press (DB/KB)	shoulders	weight_reps	per_side
 single-arm-kettlebell-clean	Single-Arm Clean (Kettlebell)	legs	weight_reps	per_side
-single-arm-kettlebell-row	Single-Arm Row (Kettlebell)	back	weight_reps	per_side
-single-arm-kettlebell-shoulder-press	Single-Arm Shoulder Press (Kettlebell)	shoulders	weight_reps	per_side
 single-arm-kettlebell-snatch	Single-Arm Snatch (Kettlebell)	legs	weight_reps	per_side
 single-arm-kettlebell-swing	Single-Arm Swing (Kettlebell)	legs	weight_reps	per_side
 single-arm-lat-pulldown	Single-Arm Lat Pulldown (Cable)	back	weight_reps	per_side
@@ -616,7 +608,6 @@ single-leg-extension	Single-Leg Extension (Machine)	legs	weight_reps	per_side
 single-leg-glute-bridge	Single-Leg Glute Bridge	legs	reps	per_side
 single-leg-hamstring-curl	Single-Leg Ball Leg Curl	legs	reps	per_side
 single-leg-hamstring-stretch	Seated Single-Leg Hamstring Stretch	legs	time	per_side
-single-leg-lunge-with-kettlebell	Lunge (Kettlebell)	legs	weight_reps	per_side
 single-leg-press	Single-Leg Press (Machine)	legs	weight_reps	per_side
 single-leg-rdl	Single-Leg Romanian Deadlift	legs	reps	per_side
 single-leg-side-glute-press	Side Glute Press (Machine)	legs	weight_reps	per_side
