@@ -25,7 +25,8 @@ turn down a file that drops one.
    becomes an alias there), or drop it (CONVENTIONS.md, New, merged or dropped). Record a wger
    exercise you merge or drop with `python3 tools/wger_new.py skip <wger id> "merged into <id>"` or
    `"dropped: why"`; it is never offered again. An entry already in a release is never removed: a copy
-   gets `retired: true` and its name goes to the kept entry's aliases.
+   is retired with `python3 tools/alternatives.py retire <id>` (it also takes the id out of every
+   live alternatives list) and its name goes to the kept entry's aliases.
 4. **Write.** A handful you write yourself. For more, give each area (chest and shoulders, back, arms,
    legs, core and cardio) to a writer agent (Opus) with `references/writer-brief.md`, in parallel.
    Drafts are JSON lists of entries in the list's own shape, plus `wger` (the wger id of a new one)

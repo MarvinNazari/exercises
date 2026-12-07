@@ -43,6 +43,15 @@ class Alternatives(unittest.TestCase):
         self.assertEqual(changed, ["squats"])
 
 
+    def test_retire_takes_it_out_of_every_list(self):
+        lib = library.load()
+        naming = alternatives.retire(lib, ["trap-bar-deadlift"])
+        self.assertIn("deadlifts", naming)
+        entries = library.by_id(lib)
+        self.assertTrue(entries["trap-bar-deadlift"]["retired"])
+        self.assertFalse([e["id"] for e in lib["exercises"] if "trap-bar-deadlift" in e.get("alternatives", [])])
+
+
 class Merge(unittest.TestCase):
     def new_entry(self):
         squat = copy.deepcopy(library.by_id(library.load())["squats"])

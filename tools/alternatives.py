@@ -4,6 +4,7 @@
     python3 tools/alternatives.py propose <id>...          # print the ranked list beside the stored one
     python3 tools/alternatives.py propose --write <id>...  # store the ranked list in those entries
     python3 tools/alternatives.py diff                     # every live entry whose stored list differs
+    python3 tools/alternatives.py retire <id>...           # retire entries, re-rank the lists that named them
 
 Only the entries named are ever written. Entries chosen by hand
 (tools/data/common.json, "hand_set") are listed by `diff` only with --all.
@@ -88,17 +89,44 @@ def write(lib, proposals):
             entries[i]["alternatives"] = found
 
 
+def retire(lib, ids):
+    """Sets `retired` on ids and takes them out of every list that names them: a live entry's
+    ranked list is ranked again; a hand-set or retired entry's list just loses them. Returns the
+    ids whose lists changed."""
+    entries = library.by_id(lib)
+    for i in ids:
+        entries[i]["retired"] = True
+    hand = set(library.data("common.json")["hand_set"])
+    naming = [e["id"] for e in lib["exercises"] if set(e.get("alternatives", [])) & set(ids)]
+    keep = [i for i in naming if i in hand or entries[i].get("retired")]
+    proposals = ranked(lib, [i for i in naming if i not in keep])
+    proposals |= {i: [a for a in entries[i]["alternatives"] if a not in ids] for i in keep}
+    write(lib, proposals)
+    return naming
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     sub = parser.add_subparsers(dest="command", required=True)
     p = sub.add_parser("propose")
     p.add_argument("ids", nargs="+")
     p.add_argument("--write", action="store_true")
+    r = sub.add_parser("retire")
+    r.add_argument("ids", nargs="+")
     d = sub.add_parser("diff")
     d.add_argument("--all", action="store_true", help="include the hand-set entries")
     args = parser.parse_args(argv)
     lib = library.load()
     entries = library.by_id(lib)
+    if args.command == "retire":
+        unknown = [i for i in args.ids if i not in entries or entries[i].get("retired")]
+        if unknown:
+            sys.exit(f"not live entries of the list: {unknown}")
+        naming = retire(lib, args.ids)
+        library.save(lib)
+        print(f"retired {', '.join(args.ids)}; lists changed: {', '.join(naming) or 'none'}")
+        print("Put the retired names into the kept entry's aliases where it merges into one.")
+        return 0
     if args.command == "diff":
         hand = set(library.data("common.json")["hand_set"])
         live = [e["id"] for e in lib["exercises"] if not e.get("retired") and (args.all or e["id"] not in hand)]
