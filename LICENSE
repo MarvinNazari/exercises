@@ -1,0 +1,34 @@
+This repository holds two kinds of work under two licences.
+
+1. The exercise list: exercises.json, exercises.txt, exercises.schema.json, the data in
+   tools/data/, and the documents (README.md, CONVENTIONS.md, CHANGELOG.md).
+
+   Copyright (c) 2026 Wavio. Licensed under the Creative Commons Attribution-ShareAlike 4.0
+   International licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+   The full text is at https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+   The list is built on the exercise data of wger (https://wger.de), CC BY-SA 4.0: the starting
+   list of exercises and many names and aliases come from it. Credit both Wavio and wger, for
+   example: "Exercise list by Wavio (https://wavio.co/exercises/), built on wger
+   (https://wger.de), CC BY-SA 4.0". Share changes under the same licence.
+
+2. The scripts: everything in tools/ except tools/data/, and the workflows in .github/.
+
+   MIT License
+
+   Copyright (c) 2026 Wavio
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+   and associated documentation files (the "Software"), to deal in the Software without
+   restriction, including without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+   Software is furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all copies or
+   substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+   BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

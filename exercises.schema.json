@@ -1,0 +1,311 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wavio.co/exercises/exercises.schema.json",
+  "title": "Exercise list",
+  "description": "The exercise list at https://wavio.co/exercises/exercises.json. The file's format field decides which branch applies; readers check it before reading and ignore fields they don't know.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/format1"
+    }
+  ],
+  "$defs": {
+    "format1": {
+      "title": "Format 1",
+      "type": "object",
+      "required": [
+        "format",
+        "generated",
+        "revision",
+        "licence",
+        "exercises"
+      ],
+      "properties": {
+        "format": {
+          "const": 1,
+          "description": "The file's format: 1."
+        },
+        "generated": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "description": "The release's date (UTC)."
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Orders releases of one day: 1 for a day's first, then 2, 3 and so on."
+        },
+        "licence": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The licence and credits, in one line."
+        },
+        "exercises": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exercise1"
+          },
+          "description": "Every exercise, sorted by id, retired ones included."
+        }
+      }
+    },
+    "exercise1": {
+      "title": "An exercise, format 1",
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "aliases",
+        "category",
+        "muscles",
+        "secondary",
+        "equipment",
+        "variation_group",
+        "measure",
+        "per_side",
+        "pattern",
+        "level",
+        "how_to"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "The exercise's id, kebab-case. It never changes and is never given to another exercise."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Display name, \"Movement (Equipment)\" in Title Case. May change between releases."
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Other names: older names, merged copies' names, common names and abbreviations. May be empty."
+        },
+        "category": {
+          "enum": [
+            "arms",
+            "legs",
+            "abs",
+            "chest",
+            "back",
+            "shoulders",
+            "calves",
+            "cardio",
+            "endurance"
+          ],
+          "description": "Body area. cardio is circuit moves and cardio machines; endurance is whole runs, rides, walks and swims."
+        },
+        "muscles": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "biceps",
+              "triceps",
+              "forearms",
+              "shoulders",
+              "chest",
+              "lats",
+              "traps",
+              "lower-back",
+              "abs",
+              "obliques",
+              "glutes",
+              "quads",
+              "hamstrings",
+              "adductors",
+              "abductors",
+              "hip-flexors",
+              "calves",
+              "neck",
+              "brachialis",
+              "serratus",
+              "soleus",
+              "tibialis"
+            ]
+          },
+          "description": "Primary muscles, the one to three the exercise is for."
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "biceps",
+              "triceps",
+              "forearms",
+              "shoulders",
+              "chest",
+              "lats",
+              "traps",
+              "lower-back",
+              "abs",
+              "obliques",
+              "glutes",
+              "quads",
+              "hamstrings",
+              "adductors",
+              "abductors",
+              "hip-flexors",
+              "calves",
+              "neck",
+              "brachialis",
+              "serratus",
+              "soleus",
+              "tibialis"
+            ]
+          },
+          "description": "Other muscles that work hard. May be empty."
+        },
+        "equipment": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "barbell",
+              "dumbbell",
+              "kettlebell",
+              "cable",
+              "machine",
+              "smith-machine",
+              "trap-bar",
+              "ez-bar",
+              "bench",
+              "incline-bench",
+              "pull-up-bar",
+              "resistance-band",
+              "swiss-ball",
+              "gym-mat",
+              "plate",
+              "landmine",
+              "suspension-trainer",
+              "bodyweight",
+              "medicine-ball",
+              "plyo-box",
+              "ab-wheel",
+              "jump-rope",
+              "battle-rope",
+              "sled",
+              "foam-roller",
+              "dip-station",
+              "roman-chair",
+              "rings",
+              "hangboard"
+            ]
+          },
+          "description": "Every piece of equipment used; bodyweight when nothing else."
+        },
+        "variation_group": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Exercises that can stand in for one another share a group id; null for none."
+        },
+        "measure": {
+          "enum": [
+            "weight_reps",
+            "assisted_reps",
+            "weighted_reps",
+            "reps",
+            "time",
+            "weight_time",
+            "distance_time",
+            "weight_distance"
+          ],
+          "description": "What a set records."
+        },
+        "per_side": {
+          "type": "boolean",
+          "description": "true when each side counts its own reps, time or distance."
+        },
+        "pattern": {
+          "enum": [
+            "vertical-pull",
+            "horizontal-pull",
+            "horizontal-push",
+            "vertical-push",
+            "dip",
+            "squat",
+            "lunge",
+            "hinge",
+            "chest-fly",
+            "shoulder-raise",
+            "shoulder-extension",
+            "rotator-cuff",
+            "scapular",
+            "elbow-flexion",
+            "elbow-extension",
+            "wrist",
+            "grip",
+            "knee-extension",
+            "knee-flexion",
+            "hip-abduction",
+            "hip-adduction",
+            "hip-extension",
+            "calf",
+            "tibialis",
+            "core-flexion",
+            "core-rotation",
+            "core-stability",
+            "carry",
+            "olympic",
+            "jump",
+            "conditioning",
+            "cardio",
+            "endurance",
+            "skill",
+            "stretch",
+            "mobility",
+            "neck",
+            "deep-core"
+          ],
+          "description": "The movement pattern."
+        },
+        "implements": {
+          "const": 2,
+          "description": "2 when two dumbbells, kettlebells or cable stacks are used at once; a set's weight is then one implement's. Left out for one."
+        },
+        "level": {
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced"
+          ],
+          "description": "How much practice the exercise needs."
+        },
+        "mechanic": {
+          "enum": [
+            "compound",
+            "isolation"
+          ],
+          "description": "compound when two or more joints move, isolation when one does. Left out for holds, stretches, mobility drills and cardio."
+        },
+        "retired": {
+          "const": true,
+          "description": "true for an exercise no longer offered, kept so saved workouts still find it. Left out otherwise."
+        },
+        "alternatives": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "description": "Up to 8 ids of live exercises that can stand in for this one, best first. Left out when none."
+        },
+        "how_to": {
+          "type": "string",
+          "pattern": "^\\*\\*Setup\\.\\*\\* ",
+          "description": "How the exercise is done, Markdown in three parts: **Setup.**, **Movement.** and **Keep steady.**"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,763 @@
+# Cadence exercise library, 2026-11-26: 758 exercises.
+# For writing Cadence strength workouts: https://wavio.co/cadence/strength-format/
+# Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.
+# Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.
+# Full entries (how-tos, muscles, equipment, alternatives): https://wavio.co/cadence/exercises.json
+1-2-kneeling-thoracic-rotation	Half-Kneeling Thoracic Rotation	abs	reps	per_side
+1-arm-half-kneeling-lat-pulldown	Half-Kneeling Single-Arm Lat Pulldown (Cable)	back	weight_reps	per_side
+1-leg-box-squat	Single-Leg Box Squat	legs	reps	per_side
+3d-lunge-warmup	Multi-Directional Lunge (Dumbbell)	legs	weight_reps	per_side implements=2
+90-90-hip-switches	90/90 Hip Switch	legs	reps	per_side
+ab-wheel	Ab Wheel Rollout	abs	reps	
+abdominal-draw-in	Abdominal Draw-In	abs	time	
+abduction-while-standing	Standing Hip Abduction	legs	reps	per_side
+active-hang	Active Hang	back	time	
+adductor-rock-backs	Adductor Rock-Back	legs	reps	per_side
+alternating-bicep-curls	Alternating Bicep Curl (Dumbbell)	arms	weight_reps	per_side implements=2
+alternating-dumbbell-hammer-curl	Alternating Hammer Curl (Dumbbell)	arms	weight_reps	per_side implements=2
+alternative-db-gorilla-rows	Gorilla Row (Dumbbell)	back	weight_reps	per_side implements=2
+ankle-dorsiflexion-rocks	Ankle Dorsiflexion Rock	calves	reps	per_side
+ankle-roll	Ankle Circle	calves	reps	per_side
+approach-jump	Approach Jump	legs	reps	
+arch-hang	Arch Hang	back	time	
+archer-pull-up	Archer Pull-Up	back	reps	per_side
+arm-raises-t-y-i	T-Y-I Raise	shoulders	reps	
+arnold-shoulder-press	Arnold Press (Dumbbell)	shoulders	weight_reps	implements=2
+assisted-chin-ups	Assisted Chin-Up (Machine)	back	assisted_reps	
+assisted-pull-up	Assisted Pull-Up (Band)	back	assisted_reps	
+back-bridge	Back Bridge	back	reps	
+back-lever	Back Lever	back	time	
+back-neck-stretch	Back Neck Stretch	back	time	
+backward-arm-circles	Backward Arm Circle	shoulders	reps	
+backward-shoulder-rotation	Shoulder Circle	shoulders	reps	
+ball-crunches	Swiss Ball Crunch	abs	reps	
+ball-slams	Ball Slam	cardio	weight_reps	
+band-bicep-curl	Bicep Curl (Band)	arms	reps	
+band-deadlift	Deadlift (Band)	legs	reps	
+band-finger-extensions	Finger Extension (Band)	arms	reps	per_side
+band-hammer-curl	Hammer Curl (Band)	arms	reps	
+band-hip-abduction	Hip Abduction (Band)	legs	reps	
+band-hip-adduction	Standing Hip Adduction (Band)	legs	reps	per_side
+band-lateral-raise	Lateral Raise (Band)	shoulders	reps	
+band-pallof-press	Pallof Press (Band)	abs	reps	per_side
+band-pull-apart-with-external-rotation	External Rotation (Band)	shoulders	reps	
+band-pull-aparts	Pull-Apart (Band)	shoulders	reps	
+band-pull-through	Pull-Through (Band)	legs	reps	
+band-shoulder-press	Shoulder Press (Band)	shoulders	reps	
+band-terminal-knee-extension	Terminal Knee Extension (Band)	legs	reps	per_side
+banded-ankle-mobility	Ankle Mobilization (Band)	calves	reps	per_side
+banded-clamshell	Clamshell (Band)	legs	reps	per_side
+banded-front-raise	Front Raise (Band)	shoulders	reps	
+banded-monster-walk	Monster Walk (Band)	legs	reps	per_side
+banded-scapular-retraction	Scapular Retraction (Band)	back	reps	per_side
+barbell-ab-rollout	Ab Rollout (Barbell)	abs	reps	
+barbell-floor-press	Floor Press (Barbell)	chest	weight_reps	
+barbell-glute-bridge	Glute Bridge (Barbell)	legs	weight_reps	
+barbell-hack-squats	Hack Squat (Barbell)	legs	weight_reps	
+barbell-lunges-standing	Lunge (Barbell)	legs	weight_reps	per_side
+barbell-lunges-walking	Walking Lunge (Barbell)	legs	weight_reps	per_side
+barbell-reverse-wrist-curl	Reverse Wrist Curl (Barbell)	arms	weight_reps	
+barbell-row-underhand	Underhand Bent-Over Row (Barbell)	back	weight_reps	
+barbell-silverback-shrug	Silverback Shrug (Barbell)	back	weight_reps	
+barbell-skull-crusher	Skull Crusher (Barbell)	arms	weight_reps	
+barbell-split-squat	Split Squat (Barbell)	legs	weight_reps	per_side
+barbell-standing-calf-raise	Standing Calf Raise (Barbell)	calves	weight_reps	
+barbell-step-back-lunge	Reverse Lunge (Barbell)	legs	weight_reps	per_side
+barbell-step-up	Step-Up (Barbell)	legs	weight_reps	per_side
+barbell-sumo-squat	Sumo Squat (Barbell)	legs	weight_reps	
+barbell-triceps-extension	Overhead Triceps Extension (Barbell)	arms	weight_reps	
+barbell-upright-row	Upright Row (Barbell)	shoulders	weight_reps	
+barbell-wrist-curl	Wrist Curl (Barbell)	arms	weight_reps	
+battle-ropes	Battle Rope Wave	cardio	time	
+bayesian-curl	Bayesian Curl (Cable)	arms	weight_reps	per_side
+bear-crawl	Bear Crawl	cardio	time	
+bear-crawl-pull-through	Bear Crawl Pull-Through (Dumbbell)	abs	weight_reps	per_side
+behind-the-back-cable-lateral-raise	Behind-the-Back Lateral Raise (Cable)	shoulders	weight_reps	per_side
+belt-squat	Belt Squat (Machine)	legs	weight_reps	
+bench-press	Bench Press (Barbell)	chest	weight_reps	
+bench-press-isometric	Bench Press Hold (Barbell)	chest	weight_time	
+bench-press-narrow-grip	Close-Grip Bench Press (Barbell)	arms	weight_reps	
+benchpress-dumbbells	Bench Press (Dumbbell)	chest	weight_reps	implements=2
+bent-over-dumbbell-rows-single-arm	Single-Arm Row (DB/KB)	back	weight_reps	per_side
+bent-over-dumbbell-rows-two-arms	Bent-Over Row (Dumbbell)	back	weight_reps	implements=2
+bent-over-row-to-external-rotation	Bent-Over Row to External Rotation (Dumbbell)	shoulders	weight_reps	implements=2
+bent-over-rowing	Bent-Over Row (Barbell)	back	weight_reps	
+biceps-curl-machine	Bicep Curl (Machine)	arms	weight_reps	
+biceps-curl-with-cable	Bicep Curl (Cable)	arms	weight_reps	
+biceps-curls-with-barbell	Bicep Curl (Barbell)	arms	weight_reps	
+biceps-curls-with-dumbbell	Bicep Curl (DB/KB)	arms	weight_reps	implements=2
+biceps-curls-with-sz-bar	Bicep Curl (EZ Bar)	arms	weight_reps	
+biceps-stretch	Bicep Stretch	arms	time	per_side
+biceps-with-trx	Bicep Curl (Suspension Trainer)	arms	reps	
+bicycle-crunches	Bicycle Crunch	abs	reps	per_side
+bird-dog	Bird Dog	abs	reps	per_side
+black-widow-knee-slides	Black Widow Knee Slide	abs	reps	per_side
+body-ups	Body-Up	arms	reps	
+bodyweight-biceps-curl	Bodyweight Bicep Curl	arms	reps	
+bodyweight-hip-thrust	Bodyweight Hip Thrust	legs	reps	
+bodyweight-squat	Bodyweight Squat	legs	reps	
+box-handstand-push-up	Box Pike Push-Up	shoulders	reps	
+box-jumps	Box Jump	legs	reps	
+box-squat	Box Squat (Barbell)	legs	weight_reps	
+boxing	Heavy Bag Work	cardio	time	
+braced-squat	Braced Squat (Plate)	legs	weight_reps	
+bretzel-stretch	Bretzel Stretch	legs	time	per_side
+broad-jump	Broad Jump	legs	reps	
+bulgarian-split-squat	Bulgarian Split Squat	legs	reps	per_side
+bulgarian-squat-with-dumbbells	Bulgarian Split Squat (Dumbbell)	legs	weight_reps	per_side implements=2
+burpees	Burpee	cardio	reps	
+bus-drivers	Bus Driver (Plate)	shoulders	weight_reps	
+butchers-block-stretch	Butcher's Block Stretch	back	time	
+butterfly	Chest Fly (Machine)	chest	weight_reps	
+butterfly-sit-up	Butterfly Sit-Up	abs	reps	
+butterfly-stretch	Butterfly Stretch	legs	time	
+butterfly-superman	Prone Prisoner Extension	back	reps	
+cable-assisted-reverse-nordic-curl	Assisted Reverse Nordic Curl (Cable)	legs	assisted_reps	
+cable-back-pressure	Back Pressure (Cable)	arms	weight_reps	per_side
+cable-chest-press	Chest Press (Cable)	chest	weight_reps	implements=2
+cable-chest-press-decline	Single-Arm Decline Chest Press (Cable)	chest	weight_reps	per_side
+cable-chest-press-incline	Single-Arm Incline Chest Press (Cable)	chest	weight_reps	per_side
+cable-concentration-curl	Concentration Curl (Cable)	arms	weight_reps	per_side
+cable-cupping	Cupping Curl (Cable)	arms	weight_reps	per_side
+cable-external-rotation	External Rotation (Cable)	shoulders	weight_reps	per_side
+cable-fly-lower-chest	High-to-Low Chest Fly (Cable)	chest	weight_reps	implements=2
+cable-front-raise-with-a-small-bar	Front Raise (Cable)	shoulders	weight_reps	
+cable-glute-extension	Glute Kickback (Cable)	legs	weight_reps	per_side
+cable-lateral-raises-single-arm	Single-Arm Lateral Raise (Cable)	shoulders	weight_reps	per_side
+cable-press-around	Single-Arm Press-Around (Cable)	chest	weight_reps	per_side
+cable-pull-through	Pull-Through (Cable)	legs	weight_reps	
+cable-rear-delt-fly	Rear Delt Fly (Cable)	shoulders	weight_reps	implements=2
+cable-rear-delt-fly-single-arm	Single-Arm Rear Delt Fly (Cable)	shoulders	weight_reps	per_side
+cable-reverse-woodchopper	Reverse Woodchopper (Cable)	abs	weight_reps	per_side
+cable-shrug-in	Shrug-In (Cable)	back	weight_reps	implements=2
+cable-side-pressure	Side Pressure (Cable)	chest	weight_reps	per_side
+cable-standing-hip-flexion	Standing Hip Flexion (Cable)	legs	weight_reps	per_side
+cable-tibialis-raise	Tibialis Raise (Cable)	calves	weight_reps	per_side
+cable-tri-extension-internal-rotation	Cross-Body Triceps Extension (Cable)	arms	weight_reps	per_side
+cable-tricep-kickback	Triceps Kickback (Cable)	arms	weight_reps	per_side
+cable-triceps-press	Single-Arm Triceps Press (Cable)	arms	weight_reps	per_side
+cable-upright-row	Upright Row (Cable)	shoulders	weight_reps	
+cable-woodchoppers	Woodchopper (Cable)	abs	weight_reps	per_side
+cable-wrist-pronation	Wrist Pronation (Cable)	arms	weight_reps	per_side
+cable-wrist-supination	Wrist Supination (Cable)	arms	weight_reps	per_side
+calf-press-using-leg-press-machine	Leg Press Calf Raise (Machine)	calves	weight_reps	
+calf-raises-on-hackenschmitt-machine	Hack Squat Calf Raise (Machine)	calves	weight_reps	
+calf-raises-one-legged	Single-Leg Calf Raise	calves	reps	per_side
+calves-foam-roller	Calf Foam Roll	calves	time	
+captains-chair-knee-raise	Captain's Chair Knee Raise	abs	reps	
+captains-chair-oblique-knee-raise	Captain's Chair Oblique Knee Raise	abs	reps	per_side
+cat-cow	Cat-Cow	back	reps	
+cat-plank	Cat Plank	abs	time	
+chair-dips	Bench Dip	arms	reps	
+chest-press	Chest Press (Machine)	chest	weight_reps	
+chest-supported-t-bar-row	Chest-Supported T-Bar Row (Machine)	back	weight_reps	
+childs-pose	Child's Pose	back	time	
+chin-tuck	Chin Tuck	back	reps	
+chin-up	Chin-Up	back	reps	
+chin-up-isometric-hold	Chin-Up Hold	back	time	
+circle-press	Circle Press (Dumbbell)	shoulders	weight_reps	implements=2
+clamshell	Clamshell	legs	reps	per_side
+clamshell-to-reverse-clamshell	Clamshell to Reverse Clamshell	legs	reps	per_side
+clap-push-up	Clap Push-Up	chest	reps	
+clean	Clean (Barbell)	legs	weight_reps	
+clean-and-jerk	Clean and Jerk (Barbell)	legs	weight_reps	
+clean-and-press	Clean and Press (Barbell)	shoulders	weight_reps	
+clean-pull	Clean Pull (Barbell)	legs	weight_reps	
+clockwise-neck-circles	Neck Circle	back	reps	
+close-grip-lat-pull-down	Close-Grip Lat Pulldown (Cable)	back	weight_reps	
+close-grip-press-ups	Close-Grip Push-Up	arms	reps	
+close-grip-supinated-lat-pulldown	Underhand Lat Pulldown (Cable)	back	weight_reps	
+cobra-stretch	Cobra Stretch	abs	time	
+commando-pull-ups	Commando Pull-Up	back	reps	per_side
+copenhagen-adduction-exercise	Copenhagen Plank	legs	time	per_side
+copenhagen-dip	Copenhagen Dip	legs	reps	per_side
+core-rotation	Russian Twist	abs	reps	per_side
+cossack-squat	Cossack Squat	legs	reps	per_side
+couch-stretch	Couch Stretch	legs	time	per_side
+countermovement-jump-cmj	Countermovement Jump	legs	reps	
+cross-body-cable-y-raise	Cross-Body Y-Raise (Cable)	shoulders	weight_reps	per_side
+cross-body-hammer-curl	Cross-Body Hammer Curl (Dumbbell)	arms	weight_reps	per_side implements=2
+cross-body-stretch	Cross-Body Shoulder Stretch	shoulders	time	per_side
+crossbody-hamstring-stretch	Crossbody Hamstring Stretch	legs	time	per_side
+crossbody-leg-swings	Lateral Leg Swing	legs	reps	per_side
+crossover-triceps-extension	Crossover Triceps Extension (Cable)	arms	weight_reps	implements=2
+crunches	Crunch	abs	reps	
+crunches-on-machine	Crunch (Machine)	abs	weight_reps	
+crunches-with-cable	Crunch (Cable)	abs	weight_reps	
+crunches-with-legs-up	Vertical Leg Crunch	abs	reps	
+cuban-press	Cuban Press (Dumbbell)	shoulders	weight_reps	implements=2
+curl-with-kettlebell-two-hands	Bicep Curl (Kettlebell)	arms	weight_reps	
+curl-with-shoulder-elevated	High-Elbow Curl (Dumbbell)	arms	weight_reps	per_side
+deadbug	Dead Bug	abs	reps	per_side
+deadlifts	Deadlift (Barbell)	legs	weight_reps	
+decline-bench-leg-raise	Decline Leg Raise	abs	reps	
+decline-bench-press-barbell	Decline Bench Press (Barbell)	chest	weight_reps	
+decline-bench-press-dumbbell	Decline Bench Press (Dumbbell)	chest	weight_reps	implements=2
+deficit-deadlift	Deficit Deadlift (Barbell)	legs	weight_reps	
+deficit-push-ups	Deficit Push-Up	chest	reps	
+devils-press	Devil's Press (Dumbbell)	shoulders	weight_reps	implements=2
+diagonal-shoulder-press	High-Incline Press (Barbell)	shoulders	weight_reps	
+diamond-push-ups	Diamond Push-Up	arms	reps	
+dips	Dip	chest	reps	
+doorway-pectoral-stretch	Doorway Chest Stretch	chest	time	per_side
+double-kettlebell-clean-and-press	Double Clean and Press (Kettlebell)	shoulders	weight_reps	implements=2
+double-kettlebell-front-squat	Front Squat (Kettlebell)	legs	weight_reps	implements=2
+double-leg-abdominal-press	Double-Leg Abdominal Press	abs	time	
+double-leg-calf-raise	Calf Raise	calves	reps	
+drag-pushdown	Drag Pushdown (Cable)	arms	weight_reps	
+dragon-flag	Dragon Flag	abs	reps	
+dragon-squat	Curtsy Lunge	legs	reps	per_side
+dumbbell-bent-over-face-pull	Bent-Over Face Pull (Dumbbell)	shoulders	weight_reps	implements=2
+dumbbell-bicep-curl-to-press	Curl to Press (Dumbbell)	arms	weight_reps	implements=2
+dumbbell-bradford-press	Bradford Press (Dumbbell)	shoulders	weight_reps	implements=2
+dumbbell-calf-raise	Standing Calf Raise (Dumbbell)	calves	weight_reps	implements=2
+dumbbell-cheat-curl	Cheat Curl (Dumbbell)	arms	weight_reps	implements=2
+dumbbell-concentration-curl	Concentration Curl (Dumbbell)	arms	weight_reps	per_side
+dumbbell-crunches	Crunch (Dumbbell)	abs	weight_reps	
+dumbbell-cyclist-squat	Cyclist Squat (Dumbbell)	legs	weight_reps	implements=2
+dumbbell-deadlift	Deadlift (Dumbbell)	legs	weight_reps	implements=2
+dumbbell-donkey-kick	Donkey Kick (Dumbbell)	legs	weight_reps	per_side
+dumbbell-drag-curls	Drag Curl (Dumbbell)	arms	weight_reps	implements=2
+dumbbell-farmers-carry	Farmer's Carry (Dumbbell)	back	weight_distance	implements=2
+dumbbell-floor-press	Floor Press (Dumbbell)	chest	weight_reps	implements=2
+dumbbell-frog-press	Frog Pump (Dumbbell)	legs	weight_reps	
+dumbbell-front-squat	Front Squat (DB/KB)	legs	weight_reps	implements=2
+dumbbell-goblet-squat	Goblet Squat (DB/KB)	legs	weight_reps	
+dumbbell-hang-power-cleans	Hang Power Clean (Dumbbell)	legs	weight_reps	implements=2
+dumbbell-hex-press	Hex Press (Dumbbell)	chest	weight_reps	implements=2
+dumbbell-hip-thrust	Hip Thrust (Dumbbell)	legs	weight_reps	
+dumbbell-incline-curl	Incline Curl (Dumbbell)	arms	weight_reps	implements=2
+dumbbell-lunges-standing	Lunge (DB/KB)	legs	weight_reps	per_side implements=2
+dumbbell-lunges-walking	Walking Lunge (Dumbbell)	legs	weight_reps	per_side implements=2
+dumbbell-rear-delt-row	Rear Delt Row (Dumbbell)	shoulders	weight_reps	implements=2
+dumbbell-rear-lunge	Reverse Lunge (Dumbbell)	legs	weight_reps	per_side implements=2
+dumbbell-reverse-wrist-curl	Reverse Wrist Curl (Dumbbell)	arms	weight_reps	implements=2
+dumbbell-romanian-deadlift	Romanian Deadlift (Dumbbell)	legs	weight_reps	implements=2
+dumbbell-scaption	Scaption (Dumbbell)	shoulders	weight_reps	implements=2
+dumbbell-seated-single-leg-calf-raise	Seated Single-Leg Calf Raise (DB/KB)	calves	weight_reps	per_side
+dumbbell-shoulder-rotations	90/90 Shoulder Rotation (Dumbbell)	shoulders	weight_reps	per_side
+dumbbell-side-bend	Side Bend (Dumbbell)	abs	weight_reps	per_side
+dumbbell-side-squat	Lateral Lunge (Dumbbell)	legs	weight_reps	per_side
+dumbbell-single-leg-calf-raise	Single-Leg Calf Raise (DB/KB)	calves	weight_reps	per_side
+dumbbell-single-leg-hip-thrust	Single-Leg Hip Thrust (Dumbbell)	legs	weight_reps	per_side
+dumbbell-snatch	Single-Arm Snatch (Dumbbell)	legs	weight_reps	per_side
+dumbbell-split-squat	Split Squat (Dumbbell)	legs	weight_reps	per_side implements=2
+dumbbell-squat	Squat (Dumbbell)	legs	weight_reps	implements=2
+dumbbell-sumo-deadlift	Sumo Deadlift (DB/KB)	legs	weight_reps	
+dumbbell-sumo-squat	Sumo Squat (Dumbbell)	legs	weight_reps	
+dumbbell-thruster	Thruster (DB/KB)	legs	weight_reps	implements=2
+dumbbell-triceps-extension	Overhead Triceps Extension (Dumbbell)	arms	weight_reps	
+dumbbell-ulnar-deviation	Ulnar Deviation (Dumbbell)	arms	weight_reps	per_side
+dumbbell-underhand-dead-row	Underhand Dead Row (Dumbbell)	back	weight_reps	implements=2
+dumbbell-wide-bicep-curls	Wide-Grip Bicep Curl (Dumbbell)	arms	weight_reps	implements=2
+dumbell-tate-press	Tate Press (Dumbbell)	arms	weight_reps	implements=2
+dynamic-planche	Plank Jump-In	cardio	time	
+dynamic-side-plank	Side Plank Hip Dip	abs	reps	per_side
+elbow-lever	Elbow Lever	abs	time	
+elbows-tucked-db-bench-press	Neutral-Grip Bench Press (Dumbbell)	arms	weight_reps	implements=2
+elephant-walks	Elephant Walk	legs	reps	per_side
+elevated-hamstring-stretch	Elevated Hamstring Stretch	legs	time	per_side
+elliptical	Elliptical	cardio	distance_time	
+exercise-band-dorsiflexion	Ankle Dorsiflexion (Band)	calves	reps	per_side
+exercise-band-plantarflexion	Ankle Plantarflexion (Band)	calves	reps	per_side
+explosive-push-ups	Explosive Push-Up	chest	reps	
+external-rotation-stretch	Seated External Rotation (Dumbbell)	shoulders	weight_reps	per_side
+extreme-lat-stretch	Lat Stretch	back	time	per_side
+extreme-pec-stretch	Extreme Pec Stretch (Dumbbell)	chest	weight_time	implements=2
+ez-bar-overhead-press	Overhead Press (EZ Bar)	shoulders	weight_reps	
+face-pulls-with-yellow-green-band	Face Pull (Band)	shoulders	reps	
+facepull	Face Pull (Cable)	shoulders	weight_reps	
+fat-grip-dumbbell-hold	Fat Grip Hold (Dumbbell)	arms	weight_time	implements=2
+feet-assisted-straight-bar-support	Assisted Straight-Bar Support Hold	arms	time	
+finger-pushup	Fingertip Push-Up	chest	reps	
+fingerboard-20-mm-edge	20 mm Edge Hang	arms	time	
+fire-hydrant-circles	Fire Hydrant Circle	legs	reps	per_side
+flexbar-tyler-twist	Tyler Twist	arms	reps	per_side
+flexbar-wrist-extension	Resistance Bar Wrist Extension	arms	reps	per_side
+flexbar-wrist-flexion	Resistance Bar Wrist Flexion	arms	reps	per_side
+floor-dips	Floor Dip	arms	reps	
+floor-glider-hamstring-curls	Slider Hamstring Curl	legs	reps	
+floor-skull-crusher	Floor Skull Crusher (EZ Bar)	arms	weight_reps	
+flutter-kicks	Flutter Kick	abs	reps	per_side
+fly-with-cable	Chest Fly (Cable)	chest	weight_reps	implements=2
+fly-with-dumbbells	Chest Fly (Dumbbell)	chest	weight_reps	implements=2
+fly-with-dumbbells-decline-bench	Decline Chest Fly (Dumbbell)	chest	weight_reps	implements=2
+foam-roller-adductors	Adductor Foam Roll	legs	time	per_side
+foam-roller-anterior-tibialis	Shin Foam Roll	calves	time	
+foam-roller-gluteus	Glute Foam Roll	legs	time	per_side
+foam-roller-iliotibial-band	IT Band Foam Roll	legs	time	per_side
+foam-roller-quadriceps	Quad Foam Roll	legs	time	
+forward-arm-circles	Forward Arm Circle	shoulders	reps	
+frog-stand	Frog Stand	shoulders	time	
+frog-stretch	Frog Stretch	legs	time	
+front-lever	Front Lever	back	time	
+front-lever-pull-up	Front Lever Row	back	reps	
+front-lever-tuck	Tuck Front Lever	back	time	
+front-neck-stretch	Front Neck Stretch	back	time	
+front-raise-cable	Single-Arm Front Raise (Cable)	shoulders	weight_reps	per_side
+front-raises	Front Raise (Dumbbell)	shoulders	weight_reps	implements=2
+front-raises-with-plates	Front Raise (Plate)	shoulders	weight_reps	
+front-split-stretch	Front Split Stretch	legs	time	per_side
+front-squats	Front Squat (Barbell)	legs	weight_reps	
+full-sit-outs	Sit-Out	abs	reps	per_side
+glute-bridge	Glute Bridge	legs	reps	
+glute-bridge-single-arm-press	Single-Arm Bridge Press (Dumbbell)	chest	weight_reps	per_side
+glute-drive	Hip Thrust (Machine)	legs	weight_reps	
+glute-ham-raise	Glute-Ham Raise	legs	reps	
+glute-kickback-machine	Glute Kickback (Machine)	legs	weight_reps	per_side
+good-morning	Good Morning	legs	reps	
+hack-squats	Hack Squat (Machine)	legs	weight_reps	
+hammer-curls	Hammer Curl (Dumbbell)	arms	weight_reps	implements=2
+hammer-levering	Wrist Levering (Dumbbell)	arms	weight_reps	per_side
+hammercurls-on-cable	Hammer Curl (Cable)	arms	weight_reps	
+hammerstrength-decline-chest-press	Decline Chest Press (Machine)	chest	weight_reps	
+hamstring-chokes	Hamstring Choke	legs	reps	per_side
+hamstring-foam-roller	Hamstring Foam Roll	legs	time	
+hamstring-kicks	Straight-Leg Kick	legs	reps	per_side
+hand-grip	Gripper Squeeze	arms	reps	per_side
+handstand	Handstand	shoulders	time	
+handstand-pushup	Handstand Push-Up	shoulders	reps	
+hang-clean	Hang Clean (Barbell)	legs	weight_reps	
+hang-snatch	Hang Snatch (Barbell)	legs	weight_reps	
+hanging-leg-raises	Hanging Leg Raise	abs	reps	
+happy-baby	Happy Baby	legs	time	
+head-tilts	Head Tilt	back	reps	per_side
+head-turns	Head Turn	back	reps	per_side
+heel-touches	Heel Touch	abs	reps	per_side
+helms-row	Helms Row (Dumbbell)	back	weight_reps	implements=2
+hercules-pillars	Hercules Hold (Cable)	arms	weight_time	implements=2
+high-cable-lateral-raise	High-Pulley Lateral Raise (Cable)	shoulders	weight_reps	per_side
+high-incline-smith-machine-press	High-Incline Press (Smith Machine)	chest	weight_reps	
+high-knee-skip	High Knee Skip	cardio	distance_time	
+high-knees	High Knees	cardio	time	
+high-plank	High Plank	abs	time	
+high-pull	High Pull (Barbell)	shoulders	weight_reps	
+high-row	Single-Arm High Row (Cable)	back	weight_reps	per_side
+hindu-pushups	Hindu Push-Up	chest	reps	
+hindu-squats	Hindu Squat	legs	reps	
+hip-airplane	Hip Airplane	legs	reps	per_side
+hip-circles	Standing Hip Circle	legs	reps	per_side
+hip-crossover	Hip Crossover	legs	reps	per_side
+hip-flexor-stretch	Kneeling Hip Flexor Stretch	legs	time	per_side
+hip-hinge	Good Morning (Barbell)	legs	weight_reps	
+hip-out-and-hip-in-lateral-steps	Lateral Walk (Band)	legs	reps	per_side
+hip-thrust	Hip Thrust (Barbell)	legs	weight_reps	
+hollow-hold	Hollow Hold	abs	time	
+horizontal-shoulder-flexion-stretch	Wall Chest Stretch	chest	time	per_side
+horse-stance-side-splits	Horse Stance	legs	time	
+hub-lift	Hub Lift (Plate)	arms	weight_time	per_side
+hyper-y-w-combo	Y-W Back Extension (Plate)	back	weight_reps	implements=2
+hyperextensions	Back Extension	back	reps	
+ice-cream-maker	Ice Cream Maker	back	reps	
+incline-bench-press-barbell	Incline Bench Press (Barbell)	chest	weight_reps	
+incline-bench-press-dumbbell	Incline Bench Press (Dumbbell)	chest	weight_reps	implements=2
+incline-bench-press-smith-machine	Incline Bench Press (Smith Machine)	chest	weight_reps	
+incline-bench-pulldown	Incline Pulldown (Cable)	back	weight_reps	
+incline-bench-reverse-fly	Incline Reverse Fly (Dumbbell)	shoulders	weight_reps	implements=2
+incline-chest-supported-dumbbell-row	Chest-Supported Row (Dumbbell)	back	weight_reps	implements=2
+incline-close-grip-barbell-bench-press	Incline Close-Grip Bench Press (Barbell)	arms	weight_reps	
+incline-crunches	Decline Crunch	abs	reps	
+incline-db-y-raise	Incline Y-Raise (Dumbbell)	shoulders	weight_reps	implements=2
+incline-dumbbell-fly	Incline Chest Fly (Dumbbell)	chest	weight_reps	implements=2
+incline-dumbbell-shoulder-press	Incline Shoulder Press (Dumbbell)	shoulders	weight_reps	implements=2
+incline-plank-with-alternate-floor-touch	Swiss Ball Plank Toe Tap	abs	reps	per_side
+incline-skull-crush	Incline Skull Crusher (Dumbbell)	arms	weight_reps	implements=2
+incline-static-hold	Incline Press Hold (Dumbbell)	chest	weight_time	implements=2
+inverted-rows	Inverted Row	back	reps	
+isometric-dumbbell-pronation-hold	Pronation Hold (Dumbbell)	arms	weight_time	per_side
+isometric-squat-to-failure	Squat Hold	legs	time	
+isometric-wipers	Isometric Wiper	chest	reps	
+isometric-wrist-curl-hold	Wrist Curl Hold (Dumbbell)	arms	weight_time	per_side
+isometric-wrist-rising-hold	Wrist Rising Hold (Dumbbell)	arms	weight_time	per_side
+jm-press	JM Press (Barbell)	arms	weight_reps	
+jump-rope-basic-jumps	Jump Rope	cardio	time	
+jumping-jacks	Jumping Jack	cardio	reps	
+jumping-lunge	Jumping Lunge	legs	reps	per_side
+jumping-pull-up	Jumping Pull-Up	back	reps	
+kegel-exercise	Kegel	abs	time	
+kelso-shrugs	Kelso Shrug (Barbell)	back	weight_reps	
+kettlebell-deadlifts	Deadlift (Kettlebell)	legs	weight_reps	
+kettlebell-goblet-squat	Goblet Squat (Kettlebell)	legs	weight_reps	
+kettlebell-high-knee-march	High Knee March (Kettlebell)	legs	weight_reps	per_side
+kettlebell-one-legged-deadlift	Single-Leg Deadlift (Kettlebell)	legs	weight_reps	per_side
+kettlebell-sumo-deadlift	Sumo Deadlift (Kettlebell)	legs	weight_reps	
+kettlebell-sumo-high-pull	Sumo High Pull (Kettlebell)	back	weight_reps	
+kettlebell-swing	Swing (Kettlebell)	legs	weight_reps	
+kettlebell-thruster	Thruster (Kettlebell)	legs	weight_reps	implements=2
+kettlebell-tibialis-raise	Tibialis Raise (Kettlebell)	calves	weight_reps	per_side
+kettlebell-windmill	Windmill (Kettlebell)	abs	weight_reps	per_side
+kettlebell-wrist-turnover	Wrist Turnover (Kettlebell)	arms	weight_reps	per_side
+kickstand-rdl	Kickstand Romanian Deadlift (Barbell)	legs	weight_reps	per_side
+knee-push-ups	Knee Push-Up	chest	reps	
+knee-raises	Hanging Knee Raise	abs	reps	
+knee-to-chest-stretch	Knee-to-Chest Stretch	legs	time	per_side
+kneeling-kickbacks	Kneeling Glute Kickback	legs	reps	per_side
+kneeling-superman	Bird Dog Hold	back	time	per_side
+kroc-row	Kroc Row (Dumbbell)	back	weight_reps	per_side
+l-sit	L-Sit	abs	time	
+l-sit-foot-supported	Foot-Supported L-Sit	abs	time	
+l-sit-pull-ups	L-Sit Pull-Up	back	reps	
+landmine-press	Shoulder Press (Landmine)	shoulders	weight_reps	
+landmine-rotation	Rotation (Landmine)	abs	weight_reps	per_side
+landmine-squat-to-press	Squat to Press (Landmine)	legs	weight_reps	
+larsen-press	Larsen Press (Barbell)	chest	weight_reps	
+lat-pull-down-straight-back	Lat Pulldown (Cable)	back	weight_reps	
+lat-pulldown-cross-body-single-arm	Cross-Body Single-Arm Lat Pulldown (Cable)	back	weight_reps	per_side
+lat-pulldown-isometric	Lat Pulldown Hold (Cable)	back	weight_time	
+lateral-push-off	Lateral Bound	legs	reps	per_side
+lateral-raise-isometric	Lateral Raise Hold (Dumbbell)	shoulders	weight_time	implements=2
+lateral-raises	Lateral Raise (Dumbbell)	shoulders	weight_reps	implements=2
+lateral-to-front-raises	Lateral-to-Front Raise (Dumbbell)	shoulders	weight_reps	implements=2
+lateral-walk	Lateral Walk	legs	reps	per_side
+lean-away-cable-lateral-raise	Lean-Away Lateral Raise (Cable)	shoulders	weight_reps	per_side
+leg-curl-with-elastic	Leg Curl (Band)	legs	reps	per_side
+leg-curls-laying	Lying Leg Curl (Machine)	legs	weight_reps	
+leg-curls-sitting	Seated Leg Curl (Machine)	legs	weight_reps	
+leg-curls-standing	Standing Leg Curl (Machine)	legs	weight_reps	per_side
+leg-extension	Leg Extension (Machine)	legs	weight_reps	
+leg-extension-isometric	Isometric Leg Extension (Machine)	legs	weight_time	
+leg-press	Leg Press (Machine)	legs	weight_reps	
+leg-presses-narrow	Narrow-Stance Leg Press (Machine)	legs	weight_reps	
+leg-presses-wide	Wide-Stance Leg Press (Machine)	legs	weight_reps	
+leg-raises-lying	Lying Leg Raise	abs	reps	
+leg-raises-standing	Captain's Chair Leg Raise	abs	reps	
+leg-swings-frontback	Leg Swing	legs	reps	per_side
+leg-wheel	Lying Leg Circle	abs	reps	
+legend-incline-bench-press	Incline Chest Press (Machine)	chest	weight_reps	
+levator-scapulae-stretch	Levator Scapulae Stretch	back	time	per_side
+long-lunge-pulse-stretch	Long Lunge Pulse Stretch	legs	reps	per_side
+low-box-squat-wide-stance	Wide-Stance Box Squat (Barbell)	legs	weight_reps	
+low-pulley-cable-fly	Low-to-High Chest Fly (Cable)	chest	weight_reps	implements=2
+lunge-with-twist-stretch	Lunge with Twist Stretch	legs	time	per_side
+lunges	Lunge	legs	reps	per_side
+lying-dumbbell-curls	Lying Bicep Curl (Dumbbell)	arms	weight_reps	implements=2
+lying-figure-four-stretch	Lying Figure-Four Stretch	legs	time	per_side
+lying-triceps-kickback	Incline Triceps Kickback (Dumbbell)	arms	weight_reps	implements=2
+machine-high-row	High Row (Machine)	back	weight_reps	
+machine-hip-abduction	Hip Abduction (Machine)	legs	weight_reps	
+machine-lateral-raise	Lateral Raise (Machine)	shoulders	weight_reps	
+machine-reverse-hyperextension	Reverse Hyperextension (Machine)	legs	weight_reps	
+march-or-jog-in-place	Jog in Place	cardio	time	
+marching-high-knees	High Knee March	legs	reps	per_side
+meadows-row	Meadows Row (Landmine)	back	weight_reps	per_side
+medicine-ball-booklet-crunch	Medicine Ball Booklet Crunch	abs	weight_reps	
+mountain-climbers	Mountain Climber	cardio	reps	per_side
+muscle-up	Muscle-Up	back	reps	
+neck-half-circles	Neck Half Circle	back	reps	
+neck-side-stretch	Neck Side Stretch	back	time	per_side
+negative-crunches	Decline Sit-Up	abs	reps	
+neutral-grip-lat-pulldown	Neutral-Grip Lat Pulldown (Cable)	back	weight_reps	
+no-push-up-burpees	No-Push-Up Burpee	cardio	reps	
+nordic-curl	Nordic Curl	legs	reps	
+one-arm-bent-row	Single-Arm Bent-Over Row (Cable)	back	weight_reps	per_side
+one-arm-overhead-cable-tricep-extension	Single-Arm Overhead Triceps Extension (Cable)	arms	weight_reps	per_side
+one-armed-push-ups	Single-Arm Push-Up	chest	reps	per_side
+one-handed-kettlebell-curls	Single-Arm Bicep Curl (Kettlebell)	arms	weight_reps	per_side
+open-book	Open Book	back	reps	per_side
+overhand-cable-curl	High Curl (Cable)	arms	weight_reps	implements=2
+overhead-cable-tricep-extension	Overhead Triceps Extension (Cable)	arms	weight_reps	
+overhead-press-isometric	Overhead Press Hold (Barbell)	shoulders	weight_time	
+overhead-squat	Overhead Squat (Barbell)	legs	weight_reps	
+overhead-triceps-extension	Overhead Triceps Extension (EZ Bar)	arms	weight_reps	
+pallof-press	Pallof Press (Cable)	abs	weight_reps	per_side
+parallel-bar-hold	Support Hold	arms	time	
+pause-bench	Paused Bench Press (Barbell)	chest	weight_reps	
+paused-squats	Pause Squat (Barbell)	legs	weight_reps	
+pec-deck-rear-delt-fly	Rear Delt Fly (Machine)	shoulders	weight_reps	
+pendelay-rows	Pendlay Row (Barbell)	back	weight_reps	
+pendulum-squat	Pendulum Squat (Machine)	legs	weight_reps	
+perpendicular-unilateral-landmine-row	Single-Arm Rear Delt Row (Landmine)	shoulders	weight_reps	per_side
+pigeon-stretch	Pigeon Stretch	legs	time	per_side
+pike-hold-floor	Pike Hold	shoulders	time	
+pike-push-ups	Pike Push-Up	shoulders	reps	
+pin-bench-press	Pin Bench Press (Barbell)	chest	weight_reps	
+pin-ohp	Pin Overhead Press (Barbell)	shoulders	weight_reps	
+pin-squat	Pin Squat (Barbell)	legs	weight_reps	
+pistol-squat	Pistol Squat	legs	reps	per_side
+planche-lean-hold	Planche Lean	shoulders	time	
+plank	Plank	abs	time	
+plank-jacks	Plank Jack	cardio	time	
+plank-reach	Plank Reach	abs	reps	per_side
+plank-shoulder-taps	Plank Shoulder Tap	abs	reps	per_side
+plank-to-elbow-extension	Plank Up-Down	abs	reps	per_side
+plank-with-alternating-leg-lift	Plank Leg Lift	legs	reps	per_side
+plantarflexion-stretch-with-band	Ankle Plantarflexion Stretch (Band)	calves	time	per_side
+plate-loaded-lat-pulldown	Plate-Loaded Lat Pulldown (Machine)	back	weight_reps	
+plate-pinch-hold	Pinch Hold (Plate)	arms	weight_time	per_side
+pogo-jumps	Pogo Jump	calves	reps	
+posterior-pelvic-tilt	Posterior Pelvic Tilt	abs	reps	
+power-clean	Power Clean (Barbell)	legs	weight_reps	
+power-snatch	Power Snatch (Barbell)	legs	weight_reps	
+preacher-curl-isometric	Preacher Curl Hold (EZ Bar)	arms	weight_time	
+preacher-curl-machine	Preacher Curl (Machine)	arms	weight_reps	
+preacher-curls	Preacher Curl (EZ Bar)	arms	weight_reps	
+prisoner-squat	Prisoner Squat	legs	reps	
+prone-scapular-retraction-arms-at-side	Prone T Raise	back	reps	
+pseudo-planche-push-up	Pseudo Planche Push-Up	shoulders	reps	
+pull-up-top-position-hold	Pull-Up Hold	back	time	
+pull-ups	Pull-Up	back	reps	
+pull-ups-neutral-grip	Neutral-Grip Pull-Up	back	reps	
+pull-ups-on-machine	Assisted Pull-Up (Machine)	back	assisted_reps	
+pull-ups-wide-grip	Wide-Grip Pull-Up	back	reps	
+pullover	Pullover (Dumbbell)	back	weight_reps	
+pullover-machine	Pullover (Machine)	back	weight_reps	
+pullup-on-fingerboard	Fingerboard Pull-Up	back	reps	
+punches	Shadow Boxing	cardio	time	
+push-press	Push Press (Barbell)	shoulders	weight_reps	
+push-up	Push-Up	chest	reps	
+push-up-rotations	Push-Up Rotation	chest	reps	per_side
+push-ups-decline	Decline Push-Up	chest	reps	
+push-ups-incline	Incline Push-Up	chest	reps	
+quad-sets	Quad Set	legs	reps	per_side
+quadriceps-stretch	Standing Quad Stretch	legs	time	per_side
+quadruped-hip-abduction	Fire Hydrant	legs	reps	per_side
+quadruped-thoracic-rotation	Quadruped Thoracic Rotation	back	reps	per_side
+rack-deadlift	Rack Pull (Barbell)	legs	weight_reps	
+reach-ups	Reach-Up Crunch	abs	reps	
+rear-delt-raises	Rear Delt Fly (Dumbbell)	shoulders	weight_reps	implements=2
+recumbent-bike	Recumbent Bike	cardio	distance_time	
+renegade-row	Renegade Row (Dumbbell)	back	weight_reps	per_side implements=2
+reverse-clamshell	Reverse Clamshell	legs	reps	per_side
+reverse-crunch	Reverse Crunch	abs	reps	
+reverse-curl	Reverse Curl (Barbell)	arms	weight_reps	
+reverse-ez-bar-cable-curls	Reverse Curl (Cable)	arms	weight_reps	
+reverse-grip-bench-press	Reverse-Grip Bench Press (Barbell)	chest	weight_reps	
+reverse-grip-dumbbell-bench-press	Reverse-Grip Bench Press (Dumbbell)	chest	weight_reps	implements=2
+reverse-grip-triceps-pushdown	Reverse-Grip Triceps Pushdown (Cable)	arms	weight_reps	
+reverse-hyperextension	Reverse Hyperextension	legs	reps	
+reverse-lunges	Reverse Lunge	legs	reps	per_side
+reverse-nordic-curl	Reverse Nordic Curl	legs	reps	
+reverse-plank	Reverse Plank	legs	time	
+reverse-preacher-curl-close-grip	Reverse Preacher Curl (EZ Bar)	arms	weight_reps	
+reverse-snow-angel	Reverse Snow Angel	back	reps	
+reverse-v-squat	Reverse V-Squat (Machine)	legs	weight_reps	
+reverse-wood-chops	Reverse Wood Chop (Band)	abs	reps	per_side
+rice-bucket-training	Rice Bucket Training	arms	time	per_side
+ring-dips	Ring Dip	chest	reps	
+ring-support-hold	Ring Support Hold	chest	time	
+rocking-triceps-pushdown	Rocking Triceps Pushdown (Cable)	arms	weight_reps	
+roll-down	Roll Down	back	reps	
+roll-overs-into-v-sits	Roll-Over into V-Sit	legs	reps	
+roman-chair-crunch	Roman Chair Sit-Up	abs	reps	
+romanian-deadlift	Romanian Deadlift (Barbell)	legs	weight_reps	
+rope-climb	Rope Climb	back	reps	
+rotary-torso-machine	Torso Rotation (Machine)	abs	weight_reps	per_side
+rowing-machine	Rowing Machine	cardio	distance_time	
+rubber-band-glute-kickback	Glute Kickback (Band)	legs	reps	per_side
+runners-lunge-stretch	Runner's Lunge Stretch	legs	time	per_side
+russian-push-ups	Russian Push-Up	chest	reps	
+russian-twist	Russian Twist (Dumbbell)	abs	weight_reps	per_side
+scapula-pulls	Scapular Pull-Up	back	reps	
+scapular-pushups	Scapular Push-Up	shoulders	reps	
+scissors	Scissor Kick	abs	reps	per_side
+scorpion-kick	Scorpion Kick	abs	reps	per_side
+seated-back-extension-machine	Back Extension (Machine)	back	weight_reps	
+seated-band-row	Seated Row (Band)	back	reps	
+seated-barbell-overhead-press	Seated Overhead Press (Barbell)	shoulders	weight_reps	
+seated-cable-chest-fly	Seated Chest Fly (Cable)	chest	weight_reps	implements=2
+seated-cable-mid-trap-shrug	Seated Mid-Trap Shrug (Cable)	back	weight_reps	
+seated-cable-row	Seated Row (Cable)	back	weight_reps	
+seated-corkscrew	Seated Corkscrew	abs	reps	per_side
+seated-dumbbell-calf-raise	Seated Calf Raise (Dumbbell)	calves	weight_reps	implements=2
+seated-dumbbell-curls	Seated Bicep Curl (Dumbbell)	arms	weight_reps	implements=2
+seated-figure-four	Seated Figure-Four Stretch	legs	time	per_side
+seated-hip-adduction	Hip Adduction (Machine)	legs	weight_reps	
+seated-knee-extension-with-overpressure	Seated Knee Extension Stretch	legs	time	per_side
+seated-knee-tuck	Seated Knee Tuck	abs	reps	
+seated-pancake-good-morning	Seated Pancake Good Morning	legs	reps	
+seated-row-machine	Seated Row (Machine)	back	weight_reps	
+seated-shoulder-extension-stretch	Seated Shoulder Extension Stretch	chest	time	
+seated-w-curl	Seated W Curl (Dumbbell)	arms	weight_reps	implements=2
+serratus-wall-slide-stretch	Serratus Wall Slide	shoulders	reps	
+shinbox-ir-stretch	Shinbox Internal Rotation Stretch	legs	time	per_side
+shotgun-row	Shotgun Row (Cable)	back	weight_reps	per_side
+shoulder-dislocates	Shoulder Pass-Through (Band)	shoulders	reps	
+shoulder-dumbbell-pendular-exercise	Shoulder Pendulum (Dumbbell)	shoulders	weight_time	per_side
+shoulder-external-rotation-with-dumbbell	Side-Lying External Rotation (Dumbbell)	shoulders	weight_reps	per_side
+shoulder-flexion-wall-stretch	Wall Shoulder Flexion Stretch	back	time	
+shoulder-internal-rotation-cable	Internal Rotation (Cable)	shoulders	weight_reps	per_side
+shoulder-press-barbell	Overhead Press (Barbell)	shoulders	weight_reps	
+shoulder-press-dumbbells	Shoulder Press (Dumbbell)	shoulders	weight_reps	implements=2
+shoulder-press-on-machine	Shoulder Press (Machine)	shoulders	weight_reps	
+shoulder-press-on-multi-press	Shoulder Press (Smith Machine)	shoulders	weight_reps	
+shoulder-width-three-point-push-up	Three-Point Push-Up	chest	reps	per_side
+shoulder-y-pull-cable	Y-Raise (Cable)	shoulders	weight_reps	implements=2
+shrimp-squat	Shrimp Squat	legs	reps	per_side
+shrugs-barbells	Shrug (Barbell)	back	weight_reps	
+shrugs-dumbbells	Shrug (Dumbbell)	back	weight_reps	implements=2
+shrugs-on-multipress	Shrug (Smith Machine)	back	weight_reps	
+side-crunch	Side Crunch	abs	reps	per_side
+side-laying-interior-rotation	Side-Lying Internal Rotation (Dumbbell)	shoulders	weight_reps	per_side
+side-lying-hip-abduction	Side-Lying Hip Abduction	legs	reps	per_side
+side-plank	Side Plank	abs	time	per_side
+side-slides-squats	Side Shuffle to Squat	cardio	reps	
+side-split-squat	Side Split Squat	legs	reps	per_side
+side-straight-arm-pulldown-cable	Side Straight-Arm Pulldown (Cable)	back	weight_reps	per_side
+side-stretch	Standing Side Stretch	back	time	per_side
+side-to-side-push-ups	Side-to-Side Push-Up	chest	reps	per_side
+single-arm-cable-curl	Single-Arm Bicep Curl (Cable)	arms	weight_reps	per_side
+single-arm-cable-pushdown	Single-Arm Triceps Pushdown (Cable)	arms	weight_reps	per_side
+single-arm-cable-row-with-rotation-floor	Half-Kneeling Rotating Row (Cable)	back	weight_reps	per_side
+single-arm-dumbbell-shoulder-press	Single-Arm Shoulder Press (DB/KB)	shoulders	weight_reps	per_side
+single-arm-kettlebell-clean	Single-Arm Clean (Kettlebell)	legs	weight_reps	per_side
+single-arm-kettlebell-row	Single-Arm Row (Kettlebell)	back	weight_reps	per_side
+single-arm-kettlebell-shoulder-press	Single-Arm Shoulder Press (Kettlebell)	shoulders	weight_reps	per_side
+single-arm-kettlebell-snatch	Single-Arm Snatch (Kettlebell)	legs	weight_reps	per_side
+single-arm-kettlebell-swing	Single-Arm Swing (Kettlebell)	legs	weight_reps	per_side
+single-arm-lat-pulldown	Single-Arm Lat Pulldown (Cable)	back	weight_reps	per_side
+single-arm-overhead-dumbbell-triceps-extension	Single-Arm Overhead Triceps Extension (Dumbbell)	arms	weight_reps	per_side
+single-arm-plank-to-row	Single-Arm Plank Row (Kettlebell)	back	weight_reps	per_side
+single-arm-preacher-curl	Single-Arm Preacher Curl (Dumbbell)	arms	weight_reps	per_side
+single-leg-balance-with-eyes-closed	Single-Leg Balance with Eyes Closed	legs	time	per_side
+single-leg-balance-with-kettlebell-circles	Single-Leg Around-the-Body Pass (Kettlebell)	legs	weight_reps	per_side
+single-leg-bosu-balance	Single-Leg Half-Ball Balance	legs	time	per_side
+single-leg-deadlift-with-dumbbell	Single-Leg Deadlift (DB/KB)	legs	weight_reps	per_side
+single-leg-extension	Single-Leg Extension (Machine)	legs	weight_reps	per_side
+single-leg-glute-bridge	Single-Leg Glute Bridge	legs	reps	per_side
+single-leg-hamstring-curl	Single-Leg Ball Leg Curl	legs	reps	per_side
+single-leg-hamstring-stretch	Seated Single-Leg Hamstring Stretch	legs	time	per_side
+single-leg-lunge-with-kettlebell	Lunge (Kettlebell)	legs	weight_reps	per_side
+single-leg-press	Single-Leg Press (Machine)	legs	weight_reps	per_side
+single-leg-rdl	Single-Leg Romanian Deadlift	legs	reps	per_side
+single-leg-side-glute-press	Side Glute Press (Machine)	legs	weight_reps	per_side
+single-leg-soft-landing-holds	Single-Leg Soft-Landing Hold	legs	reps	per_side
+sissy-squat	Sissy Squat	legs	reps	
+sit-and-reach	Sit and Reach	legs	time	
+sit-up-elbow-thrust	Sit-Up Elbow Thrust	abs	reps	per_side
+sit-ups	Sit-Up	abs	reps	
+sitting-calf-raises	Seated Calf Raise (Machine)	calves	weight_reps	
+sitting-calf-stretch-dorsiflexion	Seated Calf Stretch	calves	time	per_side
+ski-machine	Ski Machine	cardio	distance_time	
+skullcrusher-dumbbells	Skull Crusher (Dumbbell)	arms	weight_reps	implements=2
+skullcrusher-sz-bar	Skull Crusher (EZ Bar)	arms	weight_reps	
+skydiver-with-arms-in-t-position	Skydiver	back	reps	
+sled-push	Sled Push	cardio	weight_distance	
+sleeper-stretch	Sleeper Stretch	shoulders	time	per_side
+sliding-lateral-lunge	Sliding Lateral Lunge (Kettlebell)	legs	weight_reps	per_side
+sloper-hanging	Sloper Hang	arms	time	
+slow-eccentric-pull-up-negative	Negative Pull-Up	back	reps	
+smith-machine-bench-press	Bench Press (Smith Machine)	chest	weight_reps	
+smith-machine-calf-raise	Standing Calf Raise (Smith Machine)	calves	weight_reps	
+smith-machine-close-grip-bench-press	Close-Grip Bench Press (Smith Machine)	arms	weight_reps	
+smith-machine-split-squat	Split Squat (Smith Machine)	legs	weight_reps	per_side
+smith-machine-squat	Squat (Smith Machine)	legs	weight_reps	
+smr-glutes-lax-ball	Glute Ball Roll	legs	time	per_side
+snap-down	Snap Down	legs	reps	
+snatch	Snatch (Barbell)	legs	weight_reps	
+snatch-pull	Snatch Pull (Barbell)	legs	weight_reps	
+sphinx	Sphinx Pose	abs	time	
+spider-curl	Spider Curl (Dumbbell)	arms	weight_reps	implements=2
+splinter-sit-ups	Cross-Body Sit-Up	abs	reps	per_side
+split-jerk	Split Jerk (Barbell)	shoulders	weight_reps	
+split-squat	Split Squat	legs	reps	per_side
+squat-jumps	Jump Squat	legs	reps	
+squat-sky-reach-stretch	Squat Sky Reach Stretch	chest	time	per_side
+squat-thrust	Squat Thrust	cardio	reps	
+squats	Squat (Barbell)	legs	weight_reps	
+stair-master	Stair Climber	cardio	distance_time	
+standing-adduction-cable	Standing Hip Adduction (Cable)	legs	weight_reps	per_side
+standing-calf-raises	Standing Calf Raise (Machine)	calves	weight_reps	
+standing-calf-stretch	Standing Calf Stretch	calves	time	per_side
+standing-it-band-stretch	Standing IT Band Stretch	legs	time	per_side
+standing-pancake	Standing Pancake	legs	time	
+standing-pancake-good-morning	Standing Pancake Good Morning	legs	reps	
+standing-side-crunches	Standing Side Crunch	abs	reps	per_side
+standing-soleus-stretch	Standing Soleus Stretch	calves	time	per_side
+stationary-bike	Stationary Bike	cardio	distance_time	
+step-calf-stretch	Step Calf Stretch	calves	time	
+step-down	Step-Down	legs	reps	per_side
+step-jack	Step Jack	cardio	time	
+step-ups	Step-Up	legs	reps	per_side
+stiff-legged-deadlifts	Stiff-Leg Deadlift (Barbell)	legs	weight_reps	
+stomach-vacuum	Stomach Vacuum	abs	time	
+straddle-l-sit	Straddle L-Sit	abs	time	
+straight-arm-dumbbell-pullback	Straight-Arm Pullback (Dumbbell)	back	weight_reps	implements=2
+straight-arm-pull-down-rope-attachment	Straight-Arm Rope Pulldown (Cable)	back	weight_reps	
+straight-arm-pulldown-cable	Straight-Arm Pulldown (Cable)	back	weight_reps	
+straight-leg-hamstring-stretch	Straight-Leg Hamstring Stretch	legs	time	per_side
+suitcase-carry	Suitcase Carry (Dumbbell)	abs	weight_distance	per_side
+sumo-deadlift	Sumo Deadlift (Barbell)	legs	weight_reps	
+sumo-squats	Sumo Squat	legs	reps	
+superman	Superman	back	reps	
+supine-hip-abduction	Supine Hip Abduction	legs	reps	per_side
+supported-deep-squat-hold	Supported Deep Squat Hold	legs	time	
+supported-split-squat	Supported Split Squat	legs	reps	per_side
+suspended-crossess	Chest Fly (Suspension Trainer)	chest	reps	
+suspension-knee-tuck	Knee Tuck (Suspension Trainer)	abs	reps	
+suspension-push-up	Push-Up (Suspension Trainer)	chest	reps	
+swiss-ball-knee-tuck	Swiss Ball Knee Tuck	abs	reps	
+swiss-ball-leg-curl	Swiss Ball Leg Curl	legs	reps	
+t-bar-row	T-Bar Row (Landmine)	back	weight_reps	
+talons-fesses	Butt Kick	cardio	time	
+thruster	Thruster (Barbell)	legs	weight_reps	
+tibialis-raises	Tibialis Raise	calves	reps	
+toe-taps	Toe Tap	abs	reps	per_side
+toe-touch	Standing Toe Touch	legs	reps	
+toes-to-bar	Toes-to-Bar	abs	reps	
+torso-rotation-stretch	Torso Rotation Stretch	abs	time	per_side
+torso-twist	Standing Torso Twist	abs	reps	per_side
+towel-grip-dead-hang	Towel Hang	arms	time	
+towel-pull-up	Towel Pull-Up	back	reps	
+towel-superman	Towel Superman	back	reps	
+trap-3-raise	Trap-3 Raise (Dumbbell)	back	weight_reps	per_side
+trap-bar-deadlift	Deadlift (Trap Bar)	legs	weight_reps	
+trap-press	Lying Scapular Press (Dumbbell)	shoulders	weight_reps	implements=2
+tricep-dumbbell-kickback	Triceps Kickback (Dumbbell)	arms	weight_reps	implements=2
+tricep-rope-pushdowns	Triceps Rope Pushdown (Cable)	arms	weight_reps	
+triceps-dips-assisted	Assisted Dip (Machine)	chest	assisted_reps	
+triceps-on-machine	Triceps Extension (Machine)	arms	weight_reps	
+triceps-pushdown	Triceps Pushdown (Cable)	arms	weight_reps	
+triceps-pushdown-isometric	Triceps Pushdown Hold (Cable)	arms	weight_time	
+triceps-stretch	Triceps Stretch	arms	time	per_side
+trunk-rotation-with-cable	Trunk Rotation (Cable)	abs	weight_reps	per_side
+trx-dips	Dip (Suspension Trainer)	arms	reps	
+trx-hammer-curl	Hammer Curl (Suspension Trainer)	arms	reps	
+trx-obliques	Oblique Knee Tuck (Suspension Trainer)	abs	reps	per_side
+trx-rings-face-pull	Face Pull (Suspension Trainer)	shoulders	reps	
+trx-rings-y-raise	Y-Raise (Suspension Trainer)	shoulders	reps	
+trx-roll-out	Rollout (Suspension Trainer)	abs	reps	
+trx-rows	Inverted Row (Suspension Trainer)	back	reps	
+trx-single-arm-bicep-curl	Single-Arm Bicep Curl (Suspension Trainer)	arms	reps	per_side
+trx-tricep-extension	Triceps Extension (Suspension Trainer)	arms	reps	
+tuck-jump	Tuck Jump	legs	reps	
+tuck-l-sit	Tuck L-Sit	abs	time	
+tuck-planche	Tuck Planche	shoulders	time	
+turkish-get-up	Turkish Get-Up (Kettlebell)	shoulders	weight_reps	per_side
+typewriter-pull-ups	Typewriter Pull-Up	back	reps	
+tyson-push-ups	Tyson Push-Up	chest	reps	
+unilateral-cable-row	Single-Arm Seated Row (Cable)	back	weight_reps	per_side
+unilateral-cross-body-cable-pull-down	Cross-Body Straight-Arm Pulldown (Cable)	back	weight_reps	per_side
+unilateral-hip-thrust	Single-Leg Hip Thrust	legs	reps	per_side
+upper-back-foam-roll	Upper Back Foam Roll	back	time	
+upright-row-on-multi-press	Upright Row (Smith Machine)	shoulders	weight_reps	
+upright-row-sz-bar	Upright Row (EZ Bar)	shoulders	weight_reps	
+upright-row-w-dumbbells	Upright Row (Dumbbell)	shoulders	weight_reps	implements=2
+v-bar-pulldown	V-Bar Pulldown (Cable)	back	weight_reps	
+v-up	V-Up	abs	reps	
+walking-bridge	Inchworm	abs	reps	
+walking-lunge	Walking Lunge	legs	reps	per_side
+wall-balls	Wall Ball	legs	weight_reps	
+wall-handstand	Wall Handstand	shoulders	time	
+wall-pushup	Wall Push-Up	chest	reps	
+wall-sit	Wall Sit	legs	time	
+wall-slides	Wall Slide	shoulders	reps	
+weighted-dip	Weighted Dip	chest	weighted_reps	
+weighted-neck-flexion	Neck Flexion (Plate)	back	weight_reps	
+weighted-pull-up	Weighted Pull-Up	back	weighted_reps	
+weighted-push-ups	Weighted Push-Up	chest	weighted_reps	
+weighted-step-ups	Step-Up (Dumbbell)	legs	weight_reps	per_side implements=2
+wide-grip-pulldown	Wide-Grip Lat Pulldown (Cable)	back	weight_reps	
+wide-grip-supinated-lat-pulldown	Wide-Grip Underhand Lat Pulldown (Cable)	back	weight_reps	
+wide-push-up	Wide-Grip Push-Up	chest	reps	
+windshield-wipers	Hanging Windshield Wiper	abs	reps	per_side
+worlds-greatest-stretch	World's Greatest Stretch	legs	reps	per_side
+wrist-circles	Wrist Circle	arms	reps	
+wrist-curl-cable	Wrist Curl (Cable)	arms	weight_reps	per_side
+wrist-curl-dumbbells	Wrist Curl (Dumbbell)	arms	weight_reps	implements=2
+wrist-rocks	Wrist Rock	arms	reps	
+wrist-roller	Wrist Roller	arms	weight_reps	
+wrist-stretch	Wrist Flexor Stretch	arms	time	per_side
+ytwl-exercise	YTWL Raise (Dumbbell)	shoulders	weight_reps	implements=2
+ywts	YWT Raise	back	reps	
+zercher-squat	Zercher Squat (Barbell)	legs	weight_reps	
+zottman-curl	Zottman Curl (Dumbbell)	arms	weight_reps	implements=2

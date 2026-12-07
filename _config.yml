@@ -1,0 +1,12 @@
+# GitHub Pages: README.md is the page at /exercises/; exercises.json, exercises.txt and the schema
+# have no front matter, so Jekyll copies them as they are.
+title: Exercise list
+description: A list of exercises with stable ids, by Wavio, CC BY-SA 4.0.
+theme: jekyll-theme-primer
+exclude:
+  - tools/
+  - CLAUDE.md
+  - .build/
+  - .claude/
+  - .github/
+  - .gitignore

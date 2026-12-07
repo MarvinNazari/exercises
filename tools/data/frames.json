@@ -1,0 +1,1080 @@
+{
+ "about": "Our id -> its illustration's frames, paths under base, in order: one is a still, two or three a loop. From open-exercise-illustrations (CC0 1.0), forked to MarvinNazari/exercise-images and served by its GitHub Pages. Written by exercise_frames.py write; every pair was checked by eye.",
+ "base": "https://wavio.co/exercise-images/",
+ "frames": {
+  "ab-wheel": [
+   "images/ab-wheel-rollout/start.webp",
+   "images/ab-wheel-rollout/end.webp"
+  ],
+  "abduction-while-standing": [
+   "images/standing-hip-abduction/start.webp",
+   "images/standing-hip-abduction/end.webp"
+  ],
+  "active-hang": [
+   "images/dead-hang/hold.webp"
+  ],
+  "adductor-rock-backs": [
+   "images/adductor-rock-backs/start.webp",
+   "images/adductor-rock-backs/end.webp"
+  ],
+  "alternating-bicep-curls": [
+   "images/alternating-dumbbell-curl/start.webp",
+   "images/alternating-dumbbell-curl/end.webp"
+  ],
+  "ankle-dorsiflexion-rocks": [
+   "images/ankle-rocks/start.webp",
+   "images/ankle-rocks/end.webp"
+  ],
+  "ankle-roll": [
+   "images/ankle-circles/start.webp",
+   "images/ankle-circles/mid.webp",
+   "images/ankle-circles/end.webp"
+  ],
+  "ball-crunches": [
+   "images/stability-ball-crunch/start.webp",
+   "images/stability-ball-crunch/end.webp"
+  ],
+  "ball-slams": [
+   "images/medicine-ball-slam/start.webp",
+   "images/medicine-ball-slam/end.webp"
+  ],
+  "band-pull-apart-with-external-rotation": [
+   "images/band-external-rotation/start.webp",
+   "images/band-external-rotation/end.webp"
+  ],
+  "band-pull-aparts": [
+   "images/band-pull-apart/start.webp",
+   "images/band-pull-apart/end.webp"
+  ],
+  "barbell-lunges-standing": [
+   "images/barbell-lunge/start.webp",
+   "images/barbell-lunge/end.webp"
+  ],
+  "barbell-row-underhand": [
+   "images/reverse-grip-barbell-row/start.webp",
+   "images/reverse-grip-barbell-row/end.webp"
+  ],
+  "barbell-step-back-lunge": [
+   "images/barbell-reverse-lunge/start.webp",
+   "images/barbell-reverse-lunge/end.webp"
+  ],
+  "barbell-wrist-curl": [
+   "images/wrist-curl/start.webp",
+   "images/wrist-curl/end.webp"
+  ],
+  "bear-crawl": [
+   "images/bear-crawl/start.webp",
+   "images/bear-crawl/end.webp"
+  ],
+  "belt-squat": [
+   "images/belt-squat/start.webp",
+   "images/belt-squat/end.webp"
+  ],
+  "bench-press": [
+   "images/bench-press/start.webp",
+   "images/bench-press/end.webp"
+  ],
+  "bench-press-narrow-grip": [
+   "images/close-grip-bench-press/start.webp",
+   "images/close-grip-bench-press/end.webp"
+  ],
+  "benchpress-dumbbells": [
+   "images/dumbbell-chest-press/end.webp"
+  ],
+  "bent-over-dumbbell-rows-single-arm": [
+   "images/dumbbell-row/start.webp",
+   "images/dumbbell-row/end.webp"
+  ],
+  "bent-over-rowing": [
+   "images/bent-over-row/start.webp",
+   "images/bent-over-row/end.webp"
+  ],
+  "biceps-curl-with-cable": [
+   "images/cable-curl/start.webp",
+   "images/cable-curl/end.webp"
+  ],
+  "biceps-curls-with-barbell": [
+   "images/barbell-curl/start.webp",
+   "images/barbell-curl/end.webp"
+  ],
+  "biceps-curls-with-dumbbell": [
+   "images/biceps-curl/start.webp",
+   "images/biceps-curl/end.webp"
+  ],
+  "biceps-curls-with-sz-bar": [
+   "images/ez-bar-curl/start.webp",
+   "images/ez-bar-curl/end.webp"
+  ],
+  "biceps-with-trx": [
+   "images/suspension-biceps-curl/start.webp",
+   "images/suspension-biceps-curl/end.webp"
+  ],
+  "bicycle-crunches": [
+   "images/bicycle-crunch/start.webp",
+   "images/bicycle-crunch/end.webp"
+  ],
+  "bird-dog": [
+   "images/bird-dog/start.webp",
+   "images/bird-dog/end.webp"
+  ],
+  "bodyweight-squat": [
+   "images/bodyweight-squat/start.webp",
+   "images/bodyweight-squat/end.webp"
+  ],
+  "box-jumps": [
+   "images/box-jump/start.webp",
+   "images/box-jump/end.webp"
+  ],
+  "bulgarian-squat-with-dumbbells": [
+   "images/bulgarian-split-squat/start.webp",
+   "images/bulgarian-split-squat/end.webp"
+  ],
+  "burpees": [
+   "images/burpees/start.webp",
+   "images/burpees/mid.webp",
+   "images/burpees/end.webp"
+  ],
+  "butterfly": [
+   "images/pec-deck/start.webp",
+   "images/pec-deck/end.webp"
+  ],
+  "butterfly-stretch": [
+   "images/butterfly-stretch/hold.webp"
+  ],
+  "cable-external-rotation": [
+   "images/cable-external-rotation/start.webp",
+   "images/cable-external-rotation/end.webp"
+  ],
+  "cable-fly-lower-chest": [
+   "images/cable-fly-high-to-low/start.webp",
+   "images/cable-fly-high-to-low/end.webp"
+  ],
+  "cable-glute-extension": [
+   "images/cable-kickback/start.webp",
+   "images/cable-kickback/end.webp"
+  ],
+  "cable-lateral-raises-single-arm": [
+   "images/cable-lateral-raise/start.webp",
+   "images/cable-lateral-raise/end.webp"
+  ],
+  "cable-pull-through": [
+   "images/cable-pull-through/start.webp",
+   "images/cable-pull-through/end.webp"
+  ],
+  "cable-tricep-kickback": [
+   "images/cable-triceps-kickback/start.webp",
+   "images/cable-triceps-kickback/end.webp"
+  ],
+  "cable-woodchoppers": [
+   "images/cable-woodchopper/start.webp",
+   "images/cable-woodchopper/end.webp"
+  ],
+  "calf-press-using-leg-press-machine": [
+   "images/leg-press-calf-raise/start.webp",
+   "images/leg-press-calf-raise/end.webp"
+  ],
+  "captains-chair-knee-raise": [
+   "images/captains-chair-knee-raise/start.webp",
+   "images/captains-chair-knee-raise/end.webp"
+  ],
+  "cat-cow": [
+   "images/cat-cow/start.webp",
+   "images/cat-cow/end.webp"
+  ],
+  "cat-plank": [
+   "images/bear-plank/hold.webp"
+  ],
+  "chair-dips": [
+   "images/bench-dip/start.webp",
+   "images/bench-dip/end.webp"
+  ],
+  "chest-press": [
+   "images/chest-press-machine/start.webp",
+   "images/chest-press-machine/end.webp"
+  ],
+  "childs-pose": [
+   "images/childs-pose/hold.webp"
+  ],
+  "chin-up": [
+   "images/chin-up/start.webp",
+   "images/chin-up/end.webp"
+  ],
+  "clamshell": [
+   "images/clamshells/start.webp",
+   "images/clamshells/end.webp"
+  ],
+  "clap-push-up": [
+   "images/clap-push-up/start.webp",
+   "images/clap-push-up/end.webp"
+  ],
+  "cobra-stretch": [
+   "images/cobra-stretch/hold.webp"
+  ],
+  "copenhagen-adduction-exercise": [
+   "images/copenhagen-plank/hold.webp"
+  ],
+  "cossack-squat": [
+   "images/cossack-squat/start.webp",
+   "images/cossack-squat/end.webp"
+  ],
+  "cross-body-hammer-curl": [
+   "images/cross-body-hammer-curl/start.webp",
+   "images/cross-body-hammer-curl/end.webp"
+  ],
+  "cross-body-stretch": [
+   "images/cross-body-shoulder-stretch/hold.webp"
+  ],
+  "crunches": [
+   "images/crunches/start.webp",
+   "images/crunches/end.webp"
+  ],
+  "crunches-on-machine": [
+   "images/machine-abdominal-crunch/start.webp",
+   "images/machine-abdominal-crunch/end.webp"
+  ],
+  "crunches-with-cable": [
+   "images/cable-crunch/start.webp",
+   "images/cable-crunch/end.webp"
+  ],
+  "crunches-with-legs-up": [
+   "images/toe-touches/start.webp",
+   "images/toe-touches/end.webp"
+  ],
+  "deadbug": [
+   "images/dead-bug/start.webp",
+   "images/dead-bug/end.webp"
+  ],
+  "deadlifts": [
+   "images/deadlift/start.webp",
+   "images/deadlift/end.webp"
+  ],
+  "decline-bench-press-barbell": [
+   "images/decline-bench-press/start.webp",
+   "images/decline-bench-press/end.webp"
+  ],
+  "decline-bench-press-dumbbell": [
+   "images/dumbbell-decline-press/start.webp",
+   "images/dumbbell-decline-press/end.webp"
+  ],
+  "diamond-push-ups": [
+   "images/diamond-push-up/start.webp",
+   "images/diamond-push-up/end.webp"
+  ],
+  "dips": [
+   "images/dips/start.webp",
+   "images/dips/end.webp"
+  ],
+  "double-leg-calf-raise": [
+   "images/calf-raises/start.webp",
+   "images/calf-raises/end.webp"
+  ],
+  "dragon-flag": [
+   "images/dragon-flag/start.webp",
+   "images/dragon-flag/end.webp"
+  ],
+  "dragon-squat": [
+   "images/curtsy-lunge/start.webp",
+   "images/curtsy-lunge/end.webp"
+  ],
+  "dumbbell-calf-raise": [
+   "images/dumbbell-calf-raise/start.webp",
+   "images/dumbbell-calf-raise/end.webp"
+  ],
+  "dumbbell-concentration-curl": [
+   "images/concentration-curl/start.webp",
+   "images/concentration-curl/end.webp"
+  ],
+  "dumbbell-farmers-carry": [
+   "images/farmers-walk/start.webp",
+   "images/farmers-walk/end.webp"
+  ],
+  "dumbbell-floor-press": [
+   "images/dumbbell-floor-press/start.webp",
+   "images/dumbbell-floor-press/end.webp"
+  ],
+  "dumbbell-goblet-squat": [
+   "images/goblet-squat/start.webp",
+   "images/goblet-squat/end.webp"
+  ],
+  "dumbbell-hex-press": [
+   "images/dumbbell-squeeze-press/start.webp",
+   "images/dumbbell-squeeze-press/end.webp"
+  ],
+  "dumbbell-hip-thrust": [
+   "images/dumbbell-hip-thrust/start.webp",
+   "images/dumbbell-hip-thrust/end.webp"
+  ],
+  "dumbbell-incline-curl": [
+   "images/incline-dumbbell-curl/start.webp",
+   "images/incline-dumbbell-curl/end.webp"
+  ],
+  "dumbbell-lunges-standing": [
+   "images/dumbbell-lunge/start.webp",
+   "images/dumbbell-lunge/end.webp"
+  ],
+  "dumbbell-rear-lunge": [
+   "images/dumbbell-reverse-lunge/start.webp",
+   "images/dumbbell-reverse-lunge/end.webp"
+  ],
+  "dumbbell-reverse-wrist-curl": [
+   "images/dumbbell-reverse-wrist-curl/start.webp",
+   "images/dumbbell-reverse-wrist-curl/end.webp"
+  ],
+  "dumbbell-romanian-deadlift": [
+   "images/dumbbell-romanian-deadlift/start.webp",
+   "images/dumbbell-romanian-deadlift/end.webp"
+  ],
+  "dumbbell-thruster": [
+   "images/dumbbell-thruster/start.webp",
+   "images/dumbbell-thruster/end.webp"
+  ],
+  "dumbbell-triceps-extension": [
+   "images/overhead-triceps-extension/start.webp",
+   "images/overhead-triceps-extension/end.webp"
+  ],
+  "dynamic-side-plank": [
+   "images/side-plank-hip-dip/start.webp",
+   "images/side-plank-hip-dip/end.webp"
+  ],
+  "elliptical": [
+   "images/elliptical/start.webp",
+   "images/elliptical/end.webp"
+  ],
+  "exercise-band-dorsiflexion": [
+   "images/band-ankle-dorsiflexion/start.webp",
+   "images/band-ankle-dorsiflexion/end.webp"
+  ],
+  "facepull": [
+   "images/face-pulls/start.webp",
+   "images/face-pulls/end.webp"
+  ],
+  "floor-glider-hamstring-curls": [
+   "images/sliding-hamstring-curl/start.webp",
+   "images/sliding-hamstring-curl/end.webp"
+  ],
+  "flutter-kicks": [
+   "images/flutter-kicks/start.webp",
+   "images/flutter-kicks/end.webp"
+  ],
+  "fly-with-dumbbells": [
+   "images/dumbbell-fly/start.webp",
+   "images/dumbbell-fly/end.webp"
+  ],
+  "foam-roller-quadriceps": [
+   "images/foam-rolling-quads/hold.webp"
+  ],
+  "front-raise-cable": [
+   "images/cable-front-raise/start.webp",
+   "images/cable-front-raise/end.webp"
+  ],
+  "front-raises": [
+   "images/front-raises/start.webp",
+   "images/front-raises/end.webp"
+  ],
+  "front-raises-with-plates": [
+   "images/plate-front-raise/start.webp",
+   "images/plate-front-raise/end.webp"
+  ],
+  "front-squats": [
+   "images/front-squat/start.webp",
+   "images/front-squat/end.webp"
+  ],
+  "glute-bridge": [
+   "images/glute-bridge/start.webp",
+   "images/glute-bridge/end.webp"
+  ],
+  "glute-drive": [
+   "images/hip-thrust-machine/start.webp",
+   "images/hip-thrust-machine/end.webp"
+  ],
+  "glute-ham-raise": [
+   "images/glute-ham-raise/start.webp",
+   "images/glute-ham-raise/end.webp"
+  ],
+  "glute-kickback-machine": [
+   "images/machine-glute-kickback/start.webp",
+   "images/machine-glute-kickback/end.webp"
+  ],
+  "good-morning": [
+   "images/bodyweight-good-mornings/start.webp",
+   "images/bodyweight-good-mornings/end.webp"
+  ],
+  "hack-squats": [
+   "images/hack-squat/start.webp",
+   "images/hack-squat/end.webp"
+  ],
+  "hammer-curls": [
+   "images/hammer-curls/start.webp",
+   "images/hammer-curls/end.webp"
+  ],
+  "hammercurls-on-cable": [
+   "images/rope-hammer-curl/start.webp",
+   "images/rope-hammer-curl/end.webp"
+  ],
+  "handstand-pushup": [
+   "images/handstand-push-up/start.webp",
+   "images/handstand-push-up/end.webp"
+  ],
+  "hanging-leg-raises": [
+   "images/hanging-leg-raise/start.webp",
+   "images/hanging-leg-raise/end.webp"
+  ],
+  "heel-touches": [
+   "images/heel-taps/start.webp",
+   "images/heel-taps/end.webp"
+  ],
+  "high-knees": [
+   "images/high-knees/start.webp",
+   "images/high-knees/end.webp"
+  ],
+  "hindu-pushups": [
+   "images/hindu-push-up/start.webp",
+   "images/hindu-push-up/end.webp"
+  ],
+  "hindu-squats": [
+   "images/hindu-squat/start.webp",
+   "images/hindu-squat/end.webp"
+  ],
+  "hip-flexor-stretch": [
+   "images/kneeling-hip-flexor-stretch/hold.webp"
+  ],
+  "hip-hinge": [
+   "images/good-morning/start.webp",
+   "images/good-morning/end.webp"
+  ],
+  "hip-out-and-hip-in-lateral-steps": [
+   "images/band-lateral-walk/start.webp",
+   "images/band-lateral-walk/end.webp"
+  ],
+  "hip-thrust": [
+   "images/hip-thrusts/start.webp",
+   "images/hip-thrusts/end.webp"
+  ],
+  "hollow-hold": [
+   "images/hollow-body-hold/hold.webp"
+  ],
+  "horizontal-shoulder-flexion-stretch": [
+   "images/doorway-chest-stretch/hold.webp"
+  ],
+  "hyperextensions": [
+   "images/back-extensions/start.webp",
+   "images/back-extensions/end.webp"
+  ],
+  "incline-bench-press-barbell": [
+   "images/incline-bench-press/start.webp",
+   "images/incline-bench-press/end.webp"
+  ],
+  "incline-bench-press-dumbbell": [
+   "images/incline-dumbbell-press/start.webp",
+   "images/incline-dumbbell-press/end.webp"
+  ],
+  "incline-bench-press-smith-machine": [
+   "images/smith-machine-incline-press/start.webp",
+   "images/smith-machine-incline-press/end.webp"
+  ],
+  "incline-chest-supported-dumbbell-row": [
+   "images/chest-supported-dumbbell-row/start.webp",
+   "images/chest-supported-dumbbell-row/end.webp"
+  ],
+  "incline-crunches": [
+   "images/decline-crunch/start.webp",
+   "images/decline-crunch/end.webp"
+  ],
+  "incline-dumbbell-fly": [
+   "images/incline-dumbbell-fly/start.webp",
+   "images/incline-dumbbell-fly/end.webp"
+  ],
+  "inverted-rows": [
+   "images/inverted-row/start.webp",
+   "images/inverted-row/end.webp"
+  ],
+  "jump-rope-basic-jumps": [
+   "images/jump-rope/start.webp",
+   "images/jump-rope/end.webp"
+  ],
+  "jumping-jacks": [
+   "images/jumping-jacks/start.webp",
+   "images/jumping-jacks/end.webp"
+  ],
+  "kettlebell-deadlifts": [
+   "images/kettlebell-deadlift/start.webp",
+   "images/kettlebell-deadlift/end.webp"
+  ],
+  "kettlebell-sumo-deadlift": [
+   "images/kettlebell-sumo-deadlift/start.webp",
+   "images/kettlebell-sumo-deadlift/end.webp"
+  ],
+  "kettlebell-swing": [
+   "images/kettlebell-swing/start.webp",
+   "images/kettlebell-swing/end.webp"
+  ],
+  "knee-push-ups": [
+   "images/knee-push-up/start.webp",
+   "images/knee-push-up/end.webp"
+  ],
+  "knee-raises": [
+   "images/hanging-knee-raise/start.webp",
+   "images/hanging-knee-raise/end.webp"
+  ],
+  "kneeling-kickbacks": [
+   "images/donkey-kicks/start.webp",
+   "images/donkey-kicks/end.webp"
+  ],
+  "landmine-press": [
+   "images/landmine-press/start.webp",
+   "images/landmine-press/end.webp"
+  ],
+  "landmine-rotation": [
+   "images/landmine-rotation/start.webp",
+   "images/landmine-rotation/end.webp"
+  ],
+  "lat-pull-down-straight-back": [
+   "images/lat-pulldown/start.webp",
+   "images/lat-pulldown/end.webp"
+  ],
+  "lateral-push-off": [
+   "images/skater-jump/start.webp",
+   "images/skater-jump/end.webp"
+  ],
+  "lateral-raises": [
+   "images/lateral-raises/start.webp",
+   "images/lateral-raises/end.webp"
+  ],
+  "leg-curl-with-elastic": [
+   "images/band-lying-leg-curl/start.webp",
+   "images/band-lying-leg-curl/end.webp"
+  ],
+  "leg-curls-laying": [
+   "images/leg-curl/start.webp",
+   "images/leg-curl/end.webp"
+  ],
+  "leg-curls-sitting": [
+   "images/seated-leg-curl/start.webp",
+   "images/seated-leg-curl/end.webp"
+  ],
+  "leg-curls-standing": [
+   "images/standing-leg-curl-machine/start.webp",
+   "images/standing-leg-curl-machine/end.webp"
+  ],
+  "leg-extension": [
+   "images/leg-extension/start.webp",
+   "images/leg-extension/end.webp"
+  ],
+  "leg-press": [
+   "images/leg-press/start.webp",
+   "images/leg-press/end.webp"
+  ],
+  "leg-raises-lying": [
+   "images/leg-raises/start.webp",
+   "images/leg-raises/end.webp"
+  ],
+  "leg-swings-frontback": [
+   "images/leg-swings/start.webp",
+   "images/leg-swings/end.webp"
+  ],
+  "legend-incline-bench-press": [
+   "images/plate-loaded-incline-chest-press/start.webp",
+   "images/plate-loaded-incline-chest-press/end.webp"
+  ],
+  "low-pulley-cable-fly": [
+   "images/cable-fly-low-to-high/start.webp",
+   "images/cable-fly-low-to-high/end.webp"
+  ],
+  "lying-figure-four-stretch": [
+   "images/figure-four-stretch/hold.webp"
+  ],
+  "machine-hip-abduction": [
+   "images/hip-abduction-machine/start.webp",
+   "images/hip-abduction-machine/end.webp"
+  ],
+  "machine-lateral-raise": [
+   "images/machine-lateral-raise/start.webp",
+   "images/machine-lateral-raise/end.webp"
+  ],
+  "marching-high-knees": [
+   "images/marching-in-place/start.webp",
+   "images/marching-in-place/end.webp"
+  ],
+  "meadows-row": [
+   "images/meadows-row/start.webp",
+   "images/meadows-row/end.webp"
+  ],
+  "mountain-climbers": [
+   "images/mountain-climbers/start.webp",
+   "images/mountain-climbers/end.webp"
+  ],
+  "muscle-up": [
+   "images/muscle-up/start.webp",
+   "images/muscle-up/mid.webp",
+   "images/muscle-up/end.webp"
+  ],
+  "neck-side-stretch": [
+   "images/neck-side-stretch/hold.webp"
+  ],
+  "negative-crunches": [
+   "images/decline-sit-up/start.webp",
+   "images/decline-sit-up/end.webp"
+  ],
+  "nordic-curl": [
+   "images/nordic-hamstring-curl/start.webp",
+   "images/nordic-hamstring-curl/end.webp"
+  ],
+  "overhead-cable-tricep-extension": [
+   "images/cable-overhead-triceps-extension/start.webp",
+   "images/cable-overhead-triceps-extension/end.webp"
+  ],
+  "overhead-squat": [
+   "images/overhead-squat/start.webp",
+   "images/overhead-squat/end.webp"
+  ],
+  "pallof-press": [
+   "images/pallof-press/start.webp",
+   "images/pallof-press/end.webp"
+  ],
+  "pec-deck-rear-delt-fly": [
+   "images/reverse-pec-deck/start.webp",
+   "images/reverse-pec-deck/end.webp"
+  ],
+  "pendelay-rows": [
+   "images/pendlay-row/start.webp",
+   "images/pendlay-row/end.webp"
+  ],
+  "pendulum-squat": [
+   "images/pendulum-squat/start.webp",
+   "images/pendulum-squat/end.webp"
+  ],
+  "pigeon-stretch": [
+   "images/pigeon-stretch/hold.webp"
+  ],
+  "pike-push-ups": [
+   "images/pike-push-up/start.webp",
+   "images/pike-push-up/end.webp"
+  ],
+  "pistol-squat": [
+   "images/pistol-squat/start.webp",
+   "images/pistol-squat/end.webp"
+  ],
+  "plank": [
+   "images/plank/hold.webp"
+  ],
+  "plank-jacks": [
+   "images/plank-jack/start.webp",
+   "images/plank-jack/end.webp"
+  ],
+  "plank-shoulder-taps": [
+   "images/plank-shoulder-tap/start.webp",
+   "images/plank-shoulder-tap/end.webp"
+  ],
+  "plank-to-elbow-extension": [
+   "images/plank-up-down/start.webp",
+   "images/plank-up-down/end.webp"
+  ],
+  "plate-pinch-hold": [
+   "images/plate-pinch-hold/hold.webp"
+  ],
+  "power-clean": [
+   "images/power-clean/start.webp",
+   "images/power-clean/mid.webp",
+   "images/power-clean/end.webp"
+  ],
+  "preacher-curl-machine": [
+   "images/machine-preacher-curl/start.webp",
+   "images/machine-preacher-curl/end.webp"
+  ],
+  "preacher-curls": [
+   "images/preacher-curl/start.webp",
+   "images/preacher-curl/end.webp"
+  ],
+  "prone-scapular-retraction-arms-at-side": [
+   "images/prone-t-raise/start.webp",
+   "images/prone-t-raise/end.webp"
+  ],
+  "pull-ups": [
+   "images/pull-up/start.webp",
+   "images/pull-up/end.webp"
+  ],
+  "pull-ups-neutral-grip": [
+   "images/neutral-grip-pull-up/start.webp",
+   "images/neutral-grip-pull-up/end.webp"
+  ],
+  "pull-ups-on-machine": [
+   "images/assisted-pull-up/start.webp",
+   "images/assisted-pull-up/end.webp"
+  ],
+  "pull-ups-wide-grip": [
+   "images/wide-grip-pull-up/start.webp",
+   "images/wide-grip-pull-up/end.webp"
+  ],
+  "pullover": [
+   "images/dumbbell-pullover/start.webp",
+   "images/dumbbell-pullover/end.webp"
+  ],
+  "pullover-machine": [
+   "images/machine-pullover/start.webp",
+   "images/machine-pullover/end.webp"
+  ],
+  "punches": [
+   "images/shadow-boxing/start.webp",
+   "images/shadow-boxing/end.webp"
+  ],
+  "push-press": [
+   "images/push-press/start.webp",
+   "images/push-press/end.webp"
+  ],
+  "push-up": [
+   "images/push-up/start.webp",
+   "images/push-up/end.webp"
+  ],
+  "push-ups-decline": [
+   "images/decline-push-up/start.webp",
+   "images/decline-push-up/end.webp"
+  ],
+  "push-ups-incline": [
+   "images/incline-push-up/start.webp",
+   "images/incline-push-up/end.webp"
+  ],
+  "quadriceps-stretch": [
+   "images/standing-quad-stretch/hold.webp"
+  ],
+  "quadruped-thoracic-rotation": [
+   "images/thoracic-rotations/start.webp",
+   "images/thoracic-rotations/end.webp"
+  ],
+  "rack-deadlift": [
+   "images/rack-pull/start.webp",
+   "images/rack-pull/end.webp"
+  ],
+  "rear-delt-raises": [
+   "images/rear-delt-fly/start.webp",
+   "images/rear-delt-fly/end.webp"
+  ],
+  "renegade-row": [
+   "images/renegade-row/start.webp",
+   "images/renegade-row/end.webp"
+  ],
+  "reverse-crunch": [
+   "images/reverse-crunch/start.webp",
+   "images/reverse-crunch/end.webp"
+  ],
+  "reverse-curl": [
+   "images/reverse-curl/start.webp",
+   "images/reverse-curl/end.webp"
+  ],
+  "reverse-hyperextension": [
+   "images/reverse-hyperextension/start.webp",
+   "images/reverse-hyperextension/end.webp"
+  ],
+  "reverse-lunges": [
+   "images/reverse-lunge/start.webp",
+   "images/reverse-lunge/end.webp"
+  ],
+  "reverse-nordic-curl": [
+   "images/reverse-nordic/start.webp",
+   "images/reverse-nordic/mid.webp",
+   "images/reverse-nordic/end.webp"
+  ],
+  "reverse-plank": [
+   "images/reverse-plank/hold.webp"
+  ],
+  "reverse-snow-angel": [
+   "images/reverse-snow-angels/start.webp",
+   "images/reverse-snow-angels/end.webp"
+  ],
+  "romanian-deadlift": [
+   "images/romanian-deadlift/start.webp",
+   "images/romanian-deadlift/end.webp"
+  ],
+  "rowing-machine": [
+   "images/rowing-machine/start.webp",
+   "images/rowing-machine/end.webp"
+  ],
+  "run-treadmill": [
+   "images/treadmill-run/hold.webp"
+  ],
+  "scapula-pulls": [
+   "images/scap-pulls/start.webp",
+   "images/scap-pulls/end.webp"
+  ],
+  "scapular-pushups": [
+   "images/scap-push-ups/start.webp",
+   "images/scap-push-ups/end.webp"
+  ],
+  "seated-band-row": [
+   "images/band-row/start.webp",
+   "images/band-row/end.webp"
+  ],
+  "seated-cable-row": [
+   "images/seated-cable-row/start.webp",
+   "images/seated-cable-row/end.webp"
+  ],
+  "seated-dumbbell-calf-raise": [
+   "images/seated-calf-raise/start.webp",
+   "images/seated-calf-raise/end.webp"
+  ],
+  "seated-dumbbell-curls": [
+   "images/seated-dumbbell-curl/start.webp",
+   "images/seated-dumbbell-curl/end.webp"
+  ],
+  "seated-hip-adduction": [
+   "images/hip-adduction-machine/start.webp",
+   "images/hip-adduction-machine/end.webp"
+  ],
+  "seated-knee-tuck": [
+   "images/seated-knee-tuck/start.webp",
+   "images/seated-knee-tuck/end.webp"
+  ],
+  "shoulder-dislocates": [
+   "images/band-dislocates/start.webp",
+   "images/band-dislocates/end.webp"
+  ],
+  "shoulder-internal-rotation-cable": [
+   "images/cable-internal-rotation/start.webp",
+   "images/cable-internal-rotation/end.webp"
+  ],
+  "shoulder-press-barbell": [
+   "images/overhead-press/start.webp",
+   "images/overhead-press/end.webp"
+  ],
+  "shoulder-press-dumbbells": [
+   "images/dumbbell-shoulder-press/start.webp",
+   "images/dumbbell-shoulder-press/end.webp"
+  ],
+  "shoulder-press-on-machine": [
+   "images/shoulder-press-machine/start.webp",
+   "images/shoulder-press-machine/end.webp"
+  ],
+  "shrugs-barbells": [
+   "images/shrugs/start.webp",
+   "images/shrugs/end.webp"
+  ],
+  "shrugs-dumbbells": [
+   "images/dumbbell-shrug/start.webp",
+   "images/dumbbell-shrug/end.webp"
+  ],
+  "shrugs-on-multipress": [
+   "images/smith-machine-shrug/start.webp",
+   "images/smith-machine-shrug/end.webp"
+  ],
+  "side-crunch": [
+   "images/oblique-crunch/start.webp",
+   "images/oblique-crunch/end.webp"
+  ],
+  "side-lying-hip-abduction": [
+   "images/side-lying-leg-raise/start.webp",
+   "images/side-lying-leg-raise/end.webp"
+  ],
+  "side-plank": [
+   "images/side-plank/hold.webp"
+  ],
+  "side-stretch": [
+   "images/overhead-lat-side-bend/hold.webp"
+  ],
+  "single-arm-dumbbell-shoulder-press": [
+   "images/single-arm-overhead-press/start.webp",
+   "images/single-arm-overhead-press/end.webp"
+  ],
+  "single-arm-preacher-curl": [
+   "images/dumbbell-preacher-curl/start.webp",
+   "images/dumbbell-preacher-curl/end.webp"
+  ],
+  "single-leg-deadlift-with-dumbbell": [
+   "images/single-leg-romanian-deadlift/start.webp",
+   "images/single-leg-romanian-deadlift/end.webp"
+  ],
+  "single-leg-glute-bridge": [
+   "images/single-leg-glute-bridge/start.webp",
+   "images/single-leg-glute-bridge/end.webp"
+  ],
+  "single-leg-hamstring-stretch": [
+   "images/seated-hamstring-stretch/hold.webp"
+  ],
+  "single-leg-lunge-with-kettlebell": [
+   "images/kettlebell-goblet-lunge/start.webp",
+   "images/kettlebell-goblet-lunge/end.webp"
+  ],
+  "single-leg-press": [
+   "images/single-leg-leg-press/start.webp",
+   "images/single-leg-leg-press/end.webp"
+  ],
+  "sit-ups": [
+   "images/sit-up/start.webp",
+   "images/sit-up/end.webp"
+  ],
+  "sitting-calf-raises": [
+   "images/seated-calf-raise-machine/start.webp",
+   "images/seated-calf-raise-machine/end.webp"
+  ],
+  "ski-machine": [
+   "images/ski-machine/start.webp",
+   "images/ski-machine/end.webp"
+  ],
+  "skullcrusher-dumbbells": [
+   "images/dumbbell-skull-crusher/start.webp",
+   "images/dumbbell-skull-crusher/end.webp"
+  ],
+  "skullcrusher-sz-bar": [
+   "images/skull-crushers/start.webp",
+   "images/skull-crushers/end.webp"
+  ],
+  "smith-machine-squat": [
+   "images/smith-machine-squat/start.webp",
+   "images/smith-machine-squat/end.webp"
+  ],
+  "snatch": [
+   "images/snatch/start.webp",
+   "images/snatch/mid.webp",
+   "images/snatch/end.webp"
+  ],
+  "squat-jumps": [
+   "images/jump-squat/start.webp",
+   "images/jump-squat/end.webp"
+  ],
+  "squats": [
+   "images/squat/start.webp",
+   "images/squat/end.webp"
+  ],
+  "stair-master": [
+   "images/stair-climber/hold.webp"
+  ],
+  "standing-calf-raises": [
+   "images/standing-calf-raise-machine/start.webp",
+   "images/standing-calf-raise-machine/end.webp"
+  ],
+  "standing-calf-stretch": [
+   "images/wall-calf-stretch/hold.webp"
+  ],
+  "stationary-bike": [
+   "images/stationary-bike/hold.webp"
+  ],
+  "step-jack": [
+   "images/step-jack/start.webp",
+   "images/step-jack/mid.webp",
+   "images/step-jack/end.webp"
+  ],
+  "step-ups": [
+   "images/step-ups/start.webp",
+   "images/step-ups/end.webp"
+  ],
+  "straight-arm-pulldown-cable": [
+   "images/straight-arm-pulldown/start.webp",
+   "images/straight-arm-pulldown/end.webp"
+  ],
+  "suitcase-carry": [
+   "images/suitcase-carry/start.webp",
+   "images/suitcase-carry/end.webp"
+  ],
+  "sumo-deadlift": [
+   "images/sumo-deadlift/start.webp",
+   "images/sumo-deadlift/end.webp"
+  ],
+  "superman": [
+   "images/superman/start.webp",
+   "images/superman/end.webp"
+  ],
+  "t-bar-row": [
+   "images/t-bar-row/start.webp",
+   "images/t-bar-row/end.webp"
+  ],
+  "talons-fesses": [
+   "images/butt-kicks/start.webp",
+   "images/butt-kicks/end.webp"
+  ],
+  "thruster": [
+   "images/thruster/start.webp",
+   "images/thruster/end.webp"
+  ],
+  "tibialis-raises": [
+   "images/wall-tibialis-raise/start.webp",
+   "images/wall-tibialis-raise/end.webp"
+  ],
+  "toes-to-bar": [
+   "images/toes-to-bar/start.webp",
+   "images/toes-to-bar/end.webp"
+  ],
+  "trap-bar-deadlift": [
+   "images/trap-bar-deadlift/start.webp",
+   "images/trap-bar-deadlift/end.webp"
+  ],
+  "tricep-dumbbell-kickback": [
+   "images/dumbbell-kickback/start.webp",
+   "images/dumbbell-kickback/end.webp"
+  ],
+  "triceps-dips-assisted": [
+   "images/assisted-dip-machine/start.webp",
+   "images/assisted-dip-machine/end.webp"
+  ],
+  "triceps-on-machine": [
+   "images/machine-triceps-extension/start.webp",
+   "images/machine-triceps-extension/end.webp"
+  ],
+  "triceps-pushdown": [
+   "images/tricep-pushdowns/start.webp",
+   "images/tricep-pushdowns/end.webp"
+  ],
+  "triceps-stretch": [
+   "images/overhead-triceps-stretch/hold.webp"
+  ],
+  "trunk-rotation-with-cable": [
+   "images/horizontal-cable-twist/start.webp",
+   "images/horizontal-cable-twist/end.webp"
+  ],
+  "trx-rows": [
+   "images/suspension-row/start.webp",
+   "images/suspension-row/end.webp"
+  ],
+  "trx-tricep-extension": [
+   "images/suspension-triceps-extension/start.webp",
+   "images/suspension-triceps-extension/end.webp"
+  ],
+  "upright-row-w-dumbbells": [
+   "images/dumbbell-upright-row/start.webp",
+   "images/dumbbell-upright-row/end.webp"
+  ],
+  "v-bar-pulldown": [
+   "images/close-grip-lat-pulldown/start.webp",
+   "images/close-grip-lat-pulldown/end.webp"
+  ],
+  "v-up": [
+   "images/v-up/start.webp",
+   "images/v-up/end.webp"
+  ],
+  "walking-bridge": [
+   "images/inchworm/start.webp",
+   "images/inchworm/end.webp"
+  ],
+  "wall-pushup": [
+   "images/wall-push-up/start.webp",
+   "images/wall-push-up/end.webp"
+  ],
+  "wall-sit": [
+   "images/wall-sit/hold.webp"
+  ],
+  "wall-slides": [
+   "images/wall-slides/start.webp",
+   "images/wall-slides/end.webp"
+  ],
+  "weighted-step-ups": [
+   "images/dumbbell-step-up/start.webp",
+   "images/dumbbell-step-up/end.webp"
+  ],
+  "wide-push-up": [
+   "images/wide-push-up/start.webp",
+   "images/wide-push-up/end.webp"
+  ],
+  "wrist-curl-dumbbells": [
+   "images/dumbbell-wrist-curl/start.webp",
+   "images/dumbbell-wrist-curl/end.webp"
+  ],
+  "wrist-roller": [
+   "images/wrist-roller/start.webp",
+   "images/wrist-roller/end.webp"
+  ],
+  "wrist-stretch": [
+   "images/wrist-flexor-stretch/hold.webp"
+  ],
+  "zottman-curl": [
+   "images/zottman-curl/start.webp",
+   "images/zottman-curl/end.webp"
+  ]
+ }
+}
