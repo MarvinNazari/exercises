@@ -1,4 +1,4 @@
-# Exercise list, 2026-12-07: 749 exercises.
+# Exercise list, 2026-12-07: 761 exercises.
 # Strength workouts that name these ids: https://wavio.co/cadence/strength-format/
 # Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.
 # Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.
@@ -71,7 +71,7 @@ barbell-wrist-curl	Wrist Curl (Barbell)	arms	weight_reps
 battle-ropes	Battle Rope Wave	cardio	time	
 bayesian-curl	Bayesian Curl (Cable)	arms	weight_reps	per_side
 bear-crawl	Bear Crawl	cardio	time	
-bear-crawl-pull-through	Bear Crawl Pull-Through (Dumbbell)	abs	weight_reps	per_side
+bear-crawl-pull-through	Bear Crawl Pull-Through (DB/KB)	abs	weight_reps	per_side
 behind-the-back-cable-lateral-raise	Behind-the-Back Lateral Raise (Cable)	shoulders	weight_reps	per_side
 belt-squat	Belt Squat (Machine)	legs	weight_reps	
 bench-press	Bench Press (Barbell)	chest	weight_reps	
@@ -114,6 +114,7 @@ butterfly-stretch	Butterfly Stretch	legs	time
 butterfly-superman	Prone Prisoner Extension	back	reps	
 cable-assisted-reverse-nordic-curl	Assisted Reverse Nordic Curl (Cable)	legs	assisted_reps	
 cable-back-pressure	Back Pressure (Cable)	arms	weight_reps	per_side
+cable-bear-crawl-pull-through	Bear Crawl Pull-Through (Cable)	abs	weight_reps	per_side
 cable-chest-press	Chest Press (Cable)	chest	weight_reps	implements=2
 cable-chest-press-decline	Single-Arm Decline Chest Press (Cable)	chest	weight_reps	per_side
 cable-chest-press-incline	Single-Arm Incline Chest Press (Cable)	chest	weight_reps	per_side
@@ -124,6 +125,7 @@ cable-fly-lower-chest	High-to-Low Chest Fly (Cable)	chest	weight_reps	implements
 cable-front-raise-with-a-small-bar	Front Raise (Cable)	shoulders	weight_reps	
 cable-glute-extension	Glute Kickback (Cable)	legs	weight_reps	per_side
 cable-lateral-raises-single-arm	Single-Arm Lateral Raise (Cable)	shoulders	weight_reps	per_side
+cable-lying-leg-curl	Lying Leg Curl (Cable)	legs	weight_reps	
 cable-press-around	Single-Arm Press-Around (Cable)	chest	weight_reps	per_side
 cable-pull-through	Pull-Through (Cable)	legs	weight_reps	
 cable-rear-delt-fly	Rear Delt Fly (Cable)	shoulders	weight_reps	implements=2
@@ -131,7 +133,9 @@ cable-rear-delt-fly-single-arm	Single-Arm Rear Delt Fly (Cable)	shoulders	weight
 cable-reverse-woodchopper	Reverse Woodchopper (Cable)	abs	weight_reps	per_side
 cable-shrug-in	Shrug-In (Cable)	back	weight_reps	implements=2
 cable-side-pressure	Side Pressure (Cable)	chest	weight_reps	per_side
+cable-standing-hip-abduction	Standing Hip Abduction (Cable)	legs	weight_reps	per_side
 cable-standing-hip-flexion	Standing Hip Flexion (Cable)	legs	weight_reps	per_side
+cable-standing-leg-curl	Standing Leg Curl (Cable)	legs	weight_reps	per_side
 cable-tibialis-raise	Tibialis Raise (Cable)	calves	weight_reps	per_side
 cable-tri-extension-internal-rotation	Cross-Body Triceps Extension (Cable)	arms	weight_reps	per_side
 cable-tricep-kickback	Triceps Kickback (Cable)	arms	weight_reps	per_side
@@ -244,7 +248,7 @@ dumbbell-squat	Squat (Dumbbell)	legs	weight_reps	implements=2
 dumbbell-sumo-deadlift	Sumo Deadlift (DB/KB)	legs	weight_reps	
 dumbbell-sumo-squat	Sumo Squat (Dumbbell)	legs	weight_reps	
 dumbbell-thruster	Thruster (DB/KB)	legs	weight_reps	implements=2
-dumbbell-triceps-extension	Overhead Triceps Extension (Dumbbell)	arms	weight_reps	
+dumbbell-triceps-extension	Overhead Triceps Extension (DB/KB)	arms	weight_reps	
 dumbbell-ulnar-deviation	Ulnar Deviation (Dumbbell)	arms	weight_reps	per_side
 dumbbell-underhand-dead-row	Underhand Dead Row (Dumbbell)	back	weight_reps	implements=2
 dumbbell-wide-bicep-curls	Wide-Grip Bicep Curl (Dumbbell)	arms	weight_reps	implements=2
@@ -305,6 +309,9 @@ glute-ham-raise	Glute-Ham Raise	legs	reps
 glute-kickback-machine	Glute Kickback (Machine)	legs	weight_reps	per_side
 good-morning	Good Morning	legs	reps	
 hack-squats	Hack Squat (Machine)	legs	weight_reps	
+half-kneeling-cable-reverse-woodchopper	Half-Kneeling Reverse Woodchopper (Cable)	abs	weight_reps	per_side
+half-kneeling-cable-woodchopper	Half-Kneeling Woodchopper (Cable)	abs	weight_reps	per_side
+half-kneeling-woodchopper	Half-Kneeling Woodchopper (DB/KB)	abs	weight_reps	per_side
 hammer-curls	Hammer Curl (Dumbbell)	arms	weight_reps	implements=2
 hammer-levering	Wrist Levering (Dumbbell)	arms	weight_reps	per_side
 hammercurls-on-cable	Hammer Curl (Cable)	arms	weight_reps	
@@ -375,7 +382,7 @@ jumping-pull-up	Jumping Pull-Up	back	reps
 kegel-exercise	Kegel	abs	time	
 kelso-shrugs	Kelso Shrug (Barbell)	back	weight_reps	
 kettlebell-deadlifts	Deadlift (Kettlebell)	legs	weight_reps	
-kettlebell-high-knee-march	High Knee March (Kettlebell)	legs	weight_reps	per_side
+kettlebell-high-knee-march	Standing Hip Flexion (Kettlebell)	legs	weight_reps	per_side
 kettlebell-sumo-high-pull	Sumo High Pull (Kettlebell)	back	weight_reps	
 kettlebell-swing	Swing (Kettlebell)	legs	weight_reps	
 kettlebell-tibialis-raise	Tibialis Raise (Kettlebell)	calves	weight_reps	per_side
@@ -387,7 +394,7 @@ knee-raises	Hanging Knee Raise	abs	reps
 knee-to-chest-stretch	Knee-to-Chest Stretch	legs	time	per_side
 kneeling-kickbacks	Kneeling Glute Kickback	legs	reps	per_side
 kneeling-superman	Bird Dog Hold	back	time	per_side
-kroc-row	Kroc Row (Dumbbell)	back	weight_reps	per_side
+kroc-row	Kroc Row (DB/KB)	back	weight_reps	per_side
 l-sit	L-Sit	abs	time	
 l-sit-foot-supported	Foot-Supported L-Sit	abs	time	
 l-sit-pull-ups	L-Sit Pull-Up	back	reps	
@@ -522,6 +529,7 @@ reverse-hyperextension	Reverse Hyperextension	legs	reps
 reverse-lunges	Reverse Lunge	legs	reps	per_side
 reverse-nordic-curl	Reverse Nordic Curl	legs	reps	
 reverse-plank	Reverse Plank	legs	time	
+reverse-plank-knee-raise	Reverse Plank Knee Raise	legs	reps	per_side
 reverse-preacher-curl-close-grip	Reverse Preacher Curl (EZ Bar)	arms	weight_reps	
 reverse-snow-angel	Reverse Snow Angel	back	reps	
 reverse-v-squat	Reverse V-Squat (Machine)	legs	weight_reps	
@@ -540,7 +548,7 @@ rowing-machine	Rowing Machine	cardio	distance_time
 rubber-band-glute-kickback	Glute Kickback (Band)	legs	reps	per_side
 runners-lunge-stretch	Runner's Lunge Stretch	legs	time	per_side
 russian-push-ups	Russian Push-Up	chest	reps	
-russian-twist	Russian Twist (Dumbbell)	abs	weight_reps	per_side
+russian-twist	Russian Twist (DB/KB)	abs	weight_reps	per_side
 scapula-pulls	Scapular Pull-Up	back	reps	
 scapular-pushups	Scapular Push-Up	shoulders	reps	
 scissors	Scissor Kick	abs	reps	per_side
@@ -608,6 +616,7 @@ single-leg-extension	Single-Leg Extension (Machine)	legs	weight_reps	per_side
 single-leg-glute-bridge	Single-Leg Glute Bridge	legs	reps	per_side
 single-leg-hamstring-curl	Single-Leg Ball Leg Curl	legs	reps	per_side
 single-leg-hamstring-stretch	Seated Single-Leg Hamstring Stretch	legs	time	per_side
+single-leg-pogo-jump	Single-Leg Pogo Jump	calves	reps	per_side
 single-leg-press	Single-Leg Press (Machine)	legs	weight_reps	per_side
 single-leg-rdl	Single-Leg Romanian Deadlift	legs	reps	per_side
 single-leg-side-glute-press	Side Glute Press (Machine)	legs	weight_reps	per_side
@@ -666,7 +675,7 @@ straight-arm-dumbbell-pullback	Straight-Arm Pullback (Dumbbell)	back	weight_reps
 straight-arm-pull-down-rope-attachment	Straight-Arm Rope Pulldown (Cable)	back	weight_reps	
 straight-arm-pulldown-cable	Straight-Arm Pulldown (Cable)	back	weight_reps	
 straight-leg-hamstring-stretch	Straight-Leg Hamstring Stretch	legs	time	per_side
-suitcase-carry	Suitcase Carry (Dumbbell)	abs	weight_distance	per_side
+suitcase-carry	Suitcase Carry (DB/KB)	abs	weight_distance	per_side
 sumo-deadlift	Sumo Deadlift (Barbell)	legs	weight_reps	
 sumo-squats	Sumo Squat	legs	reps	
 superman	Superman	back	reps	
@@ -732,10 +741,13 @@ wall-handstand	Wall Handstand	shoulders	time
 wall-pushup	Wall Push-Up	chest	reps	
 wall-sit	Wall Sit	legs	time	
 wall-slides	Wall Slide	shoulders	reps	
+weighted-bench-dip	Weighted Bench Dip	arms	weighted_reps	
+weighted-decline-push-up	Weighted Decline Push-Up	chest	weighted_reps	
 weighted-dip	Weighted Dip	chest	weighted_reps	
 weighted-neck-flexion	Neck Flexion (Plate)	back	weight_reps	
 weighted-pull-up	Weighted Pull-Up	back	weighted_reps	
 weighted-push-ups	Weighted Push-Up	chest	weighted_reps	
+weighted-step-down	Step-Down (DB/KB)	legs	weight_reps	per_side implements=2
 weighted-step-ups	Step-Up (Dumbbell)	legs	weight_reps	per_side implements=2
 wide-grip-pulldown	Wide-Grip Lat Pulldown (Cable)	back	weight_reps	
 wide-grip-supinated-lat-pulldown	Wide-Grip Underhand Lat Pulldown (Cable)	back	weight_reps	

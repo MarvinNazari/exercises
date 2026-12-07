@@ -4,12 +4,15 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
-## Unreleased
+## 2026-12-07.2
 
 - Five dumbbell entries also take a kettlebell and are named `(DB/KB)`: Bear Crawl Pull-Through,
   Russian Twist, Overhead Triceps Extension, Kroc Row and Suitcase Carry. Ids, measures and
   implements are unchanged.
 - The woodchoppers and lifts move from the `rotation` group to their own, `woodchop`.
+- Added: `cable-bear-crawl-pull-through` (Bear Crawl Pull-Through (Cable)), `cable-lying-leg-curl` (Lying Leg Curl (Cable)), `cable-standing-hip-abduction` (Standing Hip Abduction (Cable)), `cable-standing-leg-curl` (Standing Leg Curl (Cable)), `half-kneeling-cable-reverse-woodchopper` (Half-Kneeling Reverse Woodchopper (Cable)), `half-kneeling-cable-woodchopper` (Half-Kneeling Woodchopper (Cable)), `half-kneeling-woodchopper` (Half-Kneeling Woodchopper (DB/KB)), `reverse-plank-knee-raise` (Reverse Plank Knee Raise), `single-leg-pogo-jump` (Single-Leg Pogo Jump), `weighted-bench-dip` (Weighted Bench Dip), `weighted-decline-push-up` (Weighted Decline Push-Up), `weighted-step-down` (Step-Down (DB/KB)).
+- Renamed: `bear-crawl-pull-through` from Bear Crawl Pull-Through (Dumbbell) to Bear Crawl Pull-Through (DB/KB), `dumbbell-triceps-extension` from Overhead Triceps Extension (Dumbbell) to Overhead Triceps Extension (DB/KB), `kettlebell-high-knee-march` from High Knee March (Kettlebell) to Standing Hip Flexion (Kettlebell), `kroc-row` from Kroc Row (Dumbbell) to Kroc Row (DB/KB), `russian-twist` from Russian Twist (Dumbbell) to Russian Twist (DB/KB), `suitcase-carry` from Suitcase Carry (Dumbbell) to Suitcase Carry (DB/KB).
+- Edited 34 other entries (how-to, muscles, aliases, alternatives or other fields).
 
 ## 2026-12-07.1
 
