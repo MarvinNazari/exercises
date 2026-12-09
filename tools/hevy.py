@@ -3,7 +3,7 @@
     python3 tools/hevy.py           # check hevy.json against exercises.json
     python3 tools/hevy.py --format  # also rewrite it in its layout (sorted, one template per line)
 
-A template is in the file only when it is the same exercise as the list's entry: same movement,
+Each row is Hevy's template id → the list's id. A template is in the file only when it is the same exercise as the list's entry: same movement,
 same equipment, same variant. A template with no such entry is left out, and a reader shows it by
 Hevy's title. `implements` is written only when the template differs from the entry (one kettlebell
 on an entry for two dumbbells): Hevy logs the combined weight, so a reader divides by it.
@@ -48,21 +48,13 @@ def problems(hevy, lib):
     if not isinstance(templates, dict) or not templates:
         return found + ["hevy.json: templates is missing or empty"]
     entries = library.by_id(lib)
-    titles = {}
     for key, row in templates.items():
         where = f"hevy.json {key}"
         if not TEMPLATE_ID.match(key):
             found.append(f"{where}: not a Hevy template id (8 upper-case letters and digits)")
-        if not isinstance(row, dict) or set(row) - {"id", "title", "implements"}:
-            found.append(f"{where}: a template has id, title and, when it differs, implements")
+        if not isinstance(row, dict) or set(row) - {"id", "implements"}:
+            found.append(f"{where}: a template has id and, when it differs, implements")
             continue
-        title = row.get("title")
-        if not isinstance(title, str) or not title.strip():
-            found.append(f"{where}: title is missing")
-        elif title in titles:
-            found.append(f"{where}: title {title!r} is also on {titles[title]}")
-        else:
-            titles[title] = key
         entry = entries.get(row.get("id"))
         if entry is None:
             found.append(f"{where}: {row.get('id')!r} is not in exercises.json")
