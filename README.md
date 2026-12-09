@@ -151,6 +151,9 @@ list, for importing workouts from Hevy:
   by the template's own `implements` when it has one (one kettlebell on an entry for two dumbbells).
 - It changes with the list and is checked against it before every release.
 
+Thanks to Jae ([@agiantwhale](https://github.com/agiantwhale)) for the first version of this map, made
+for [workoutcontext](https://github.com/agiantwhale/workoutcontext).
+
 ## Contributing
 
 Open an issue for a missing exercise, a wrong muscle or measure, or a how-to that reads wrong. Pull
