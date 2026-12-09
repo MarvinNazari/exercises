@@ -26,7 +26,7 @@ import datetime
 import sys
 
 import check
-import hevy
+import mappings
 import library
 import lists
 
@@ -133,8 +133,7 @@ def main(argv=None):
     lib["generated"], lib["revision"] = stamp(previous, today())
     version = f"{lib['generated']}.{lib['revision']}"
     found = check.run(lib, library.at(tag) if tag else None) + check.schema_problems(lib)
-    if hevy.FILE.exists():
-        found += hevy.problems(hevy.load(), lib)
+    found += mappings.all_problems(lib, layout=False)
     if found:
         sys.exit("not released:\n" + "\n".join(found))
     entry = changelog(text, version, computed)

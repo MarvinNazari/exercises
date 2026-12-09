@@ -11,8 +11,8 @@ use under CC BY-SA 4.0.
   Endurance sessions and retired exercises are left out.
 - [exercises.schema.json](https://wavio.co/exercises/exercises.schema.json): the JSON Schema, one
   for every format.
-- [hevy.json](https://wavio.co/exercises/hevy.json): Hevy's built-in exercise templates matched to
-  these ids (see [Hevy templates](#hevy-templates)).
+- [mappings/hevy.json](https://wavio.co/exercises/mappings/hevy.json): Hevy's exercise ids matched to
+  these ids (see [Mappings](#mappings)).
 - [CHANGELOG.md](CHANGELOG.md): what each release added, retired, renamed or changed.
 - [CONVENTIONS.md](CONVENTIONS.md): the rules every entry follows.
 
@@ -131,26 +131,28 @@ show the entry without it.
 - Look exercises up by `id`. Show retired ones when a saved workout names them; offer only live ones
   for new workouts.
 
-## Hevy templates
+## Mappings
 
-`hevy.json` maps Hevy's built-in exercise templates, by their `exercise_template_id`, to ids in this
-list, for importing workouts from Hevy:
+`mappings/` holds one file per app, matching the app's own exercise ids to ids in this list, for
+importing that app's workouts. Today there is one, `mappings/hevy.json`: Hevy's built-in exercise
+templates, by their `exercise_template_id`.
 
 ```json
-{"format": 1, "source": "...", "licence": "...", "templates": {
+{"format": 1, "source": "...", "licence": "...", "exercises": {
   "79D0BB3A": {"id": "bench-press"},
   "3601968B": {"id": "benchpress-dumbbells"}
 }}
 ```
 
-- A template is in the file only when it is the same exercise as the entry: same movement, same
-  equipment, same variant, the same number of dumbbells or kettlebells. One that isn't there has no such entry; show it by Hevy's title.
-- Take the name, `measure` and `per_side` from the list's entry.
-- Hevy logs the combined weight of a set (both dumbbells). Divide it by the entry's `implements`.
-- It changes with the list and is checked against it before every release.
+- An exercise is in the file only when it is the same exercise as the entry: same movement, same
+  equipment, same variant, the same number of dumbbells or kettlebells. One that isn't there has no
+  such entry; show it by the app's own name.
+- Take the name, `measure`, `per_side` and `implements` from the list's entry. Hevy logs the combined
+  weight of a set (both dumbbells), so divide it by `implements`.
+- The files change with the list and are checked against it before every release.
 
-Thanks to Jae ([@agiantwhale](https://github.com/agiantwhale)) for the first version of this map, made
-for [workoutcontext](https://github.com/agiantwhale/workoutcontext).
+Thanks to Jae ([@agiantwhale](https://github.com/agiantwhale)) for the first version of the Hevy map,
+made for [workoutcontext](https://github.com/agiantwhale/workoutcontext).
 
 ## Contributing
 
@@ -166,7 +168,7 @@ requests are welcome:
   `revision`, `exercises.txt` and the changelog's released entries alone, and may add notes under
   "Unreleased" in CHANGELOG.md.
 
-`tools/` holds the scripts: `check.py` (every rule), `hevy.py` (checks `hevy.json`), `alternatives.py` (ranks alternatives),
+`tools/` holds the scripts: `check.py` (every rule), `mappings.py` (checks `mappings/`), `alternatives.py` (ranks alternatives),
 `merge.py` (folds a draft in), `wger_new.py` (finds new exercises in wger), `release.py`, `page.py`
 (a review page for a draft) and `schema.py`. `tools/data/` holds the wger id table, the exercises
 taken out before the first release, the most used exercises, and an illustrations table that is
@@ -178,7 +180,7 @@ The list (`exercises.json`, `exercises.txt`, the schema and the documents) is ©
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It is built on the exercise data of
 [wger](https://wger.de) (CC BY-SA 4.0): the starting list of exercises and many names and aliases come
 from it. The how-tos are written for this list. Credit both when you use it, for example: "Exercise
-list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". `hevy.json` is part of the list; its first version
+list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". `mappings/` is part of the list; the Hevy map's first version
 was made by Jae ([@agiantwhale](https://github.com/agiantwhale)) for
 [workoutcontext](https://github.com/agiantwhale/workoutcontext). The scripts in `tools/`
 are MIT. See [LICENSE](LICENSE).

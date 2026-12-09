@@ -1,8 +1,8 @@
 {
  "format": 1,
- "source": "Hevy's built-in exercise templates, keyed by exercise_template_id, matched to exercises.json",
+ "source": "Hevy's built-in exercise templates, by exercise_template_id",
  "licence": "Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.",
- "templates": {
+ "exercises": {
   "018ADC12":{"id":"pendelay-rows"},
   "01A35BF9":{"id":"biceps-curls-with-sz-bar"},
   "0222DB42":{"id":"rowing-machine"},
@@ -164,7 +164,7 @@
   "5F4E6DD3":{"id":"dumbbell-deadlift"},
   "5F8903BF":{"id":"turkish-get-up"},
   "6120CAAB":{"id":"leg-curls-standing"},
-  "6127A3AD":{"id":"tricep-dumbbell-kickback"},
+  "6127A3AD":{"id":"dumbbell-single-arm-triceps-kickback"},
   "6182EE83":{"id":"trx-tricep-extension"},
   "629AE73D":{"id":"single-leg-extension"},
   "6433CD93":{"id":"single-arm-dumbbell-shoulder-press"},
