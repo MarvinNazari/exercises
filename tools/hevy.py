@@ -3,10 +3,9 @@
     python3 tools/hevy.py           # check hevy.json against exercises.json
     python3 tools/hevy.py --format  # also rewrite it in its layout (sorted, one template per line)
 
-Each row is Hevy's template id → the list's id. A template is in the file only when it is the same exercise as the list's entry: same movement,
-same equipment, same variant. A template with no such entry is left out, and a reader shows it by
-Hevy's title. `implements` is written only when the template differs from the entry (one kettlebell
-on an entry for two dumbbells): Hevy logs the combined weight, so a reader divides by it.
+Each row is Hevy's template id → the list's id. A template is in the file only when it is the
+same exercise as the list's entry: same movement, same equipment, same variant, the same number of
+implements. A template with no such entry is left out, and a reader shows it by Hevy's title.
 """
 
 import argparse
@@ -52,8 +51,8 @@ def problems(hevy, lib):
         where = f"hevy.json {key}"
         if not TEMPLATE_ID.match(key):
             found.append(f"{where}: not a Hevy template id (8 upper-case letters and digits)")
-        if not isinstance(row, dict) or set(row) - {"id", "implements"}:
-            found.append(f"{where}: a template has id and, when it differs, implements")
+        if not isinstance(row, dict) or set(row) != {"id"}:
+            found.append(f"{where}: a template has an id and nothing else")
             continue
         entry = entries.get(row.get("id"))
         if entry is None:
@@ -61,11 +60,6 @@ def problems(hevy, lib):
             continue
         if entry.get("retired"):
             found.append(f"{where}: {row['id']} is retired")
-        if "implements" in row:
-            if row["implements"] not in (1, 2):
-                found.append(f"{where}: implements is 1 or 2")
-            elif row["implements"] == entry.get("implements", 1):
-                found.append(f"{where}: implements {row['implements']} is the entry's own; leave it out")
     return found
 
 

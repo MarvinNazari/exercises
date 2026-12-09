@@ -24,7 +24,6 @@ class Problems(unittest.TestCase):
         good = file(**{
             "79D0BB3A": {"id": "bench-press"},
             "3601968B": {"id": "benchpress-dumbbells"},
-            "0A1B2C3D": {"id": "benchpress-dumbbells", "implements": 1},
         })
         self.assertEqual(hevy.problems(good, LIB), [])
 
@@ -37,11 +36,9 @@ class Problems(unittest.TestCase):
         self.assertIn("not in exercises.json", found[0] + found[1])
         self.assertIn("retired", found[0] + found[1])
 
-    def test_implements_only_when_it_differs(self):
-        found = hevy.problems(file(**{"3601968B": {"id": "benchpress-dumbbells", "implements": 2}}), LIB)
-        self.assertEqual(found, ["hevy.json 3601968B: implements 2 is the entry's own; leave it out"])
-        found = hevy.problems(file(**{"3601968B": {"id": "bench-press", "implements": 3}}), LIB)
-        self.assertEqual(found, ["hevy.json 3601968B: implements is 1 or 2"])
+    def test_a_row_is_only_an_id(self):
+        found = hevy.problems(file(**{"3601968B": {"id": "benchpress-dumbbells", "implements": 1}}), LIB)
+        self.assertEqual(found, ["hevy.json 3601968B: a template has an id and nothing else"])
 
     def test_keys_and_fields(self):
         found = hevy.problems(file(**{

@@ -139,15 +139,14 @@ list, for importing workouts from Hevy:
 ```json
 {"format": 1, "source": "...", "licence": "...", "templates": {
   "79D0BB3A": {"id": "bench-press"},
-  "0A1B2C3D": {"id": "...", "implements": 1}
+  "3601968B": {"id": "benchpress-dumbbells"}
 }}
 ```
 
 - A template is in the file only when it is the same exercise as the entry: same movement, same
-  equipment, same variant. One that isn't there has no such entry; show it by Hevy's title.
+  equipment, same variant, the same number of dumbbells or kettlebells. One that isn't there has no such entry; show it by Hevy's title.
 - Take the name, `measure` and `per_side` from the list's entry.
-- Hevy logs the combined weight of a set (both dumbbells). Divide it by the entry's `implements`, or
-  by the template's own `implements` when it has one (one kettlebell on an entry for two dumbbells).
+- Hevy logs the combined weight of a set (both dumbbells). Divide it by the entry's `implements`.
 - It changes with the list and is checked against it before every release.
 
 Thanks to Jae ([@agiantwhale](https://github.com/agiantwhale)) for the first version of this map, made
