@@ -105,7 +105,7 @@ them out).
 **Equipment:** `barbell`, `dumbbell`, `kettlebell`, `cable`, `machine`, `smith-machine`, `trap-bar`,
 `ez-bar`, `bench`, `incline-bench`, `pull-up-bar`, `resistance-band`, `swiss-ball`, `gym-mat`, `plate`,
 `landmine`, `suspension-trainer`, `bodyweight`, `medicine-ball`, `plyo-box`, `ab-wheel`, `jump-rope`,
-`battle-rope`, `sled`, `foam-roller`, `dip-station`, `roman-chair`, `rings`, `hangboard`.
+`battle-rope`, `sled`, `foam-roller`, `dip-station`, `roman-chair`, `rings`, `hangboard`, `sandbag`.
 
 **Patterns:** `vertical-pull`, `horizontal-pull`, `horizontal-push`, `vertical-push`, `dip`, `squat`,
 `lunge`, `hinge`, `chest-fly`, `shoulder-raise`, `shoulder-extension`, `rotator-cuff`, `scapular`,
