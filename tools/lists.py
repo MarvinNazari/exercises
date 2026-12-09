@@ -16,7 +16,7 @@ MUSCLES = ["biceps", "triceps", "forearms", "shoulders", "chest", "lats", "traps
 EQUIPMENT = ["barbell", "dumbbell", "kettlebell", "cable", "machine", "smith-machine", "trap-bar", "ez-bar",
              "bench", "incline-bench", "pull-up-bar", "resistance-band", "swiss-ball", "gym-mat", "plate",
              "landmine", "suspension-trainer", "bodyweight", "medicine-ball", "plyo-box", "ab-wheel", "jump-rope",
-             "battle-rope", "sled", "foam-roller", "dip-station", "roman-chair", "rings", "hangboard"]
+             "battle-rope", "sled", "foam-roller", "dip-station", "roman-chair", "rings", "hangboard", "sandbag"]
 
 MEASURES = ["weight_reps", "assisted_reps", "weighted_reps", "reps", "time", "weight_time", "distance_time",
             "weight_distance"]
@@ -33,7 +33,7 @@ PATTERNS = ["vertical-pull", "horizontal-pull", "horizontal-push", "vertical-pus
 
 # The bracket at the end of a name: what carries the load.
 BRACKETS = ["Barbell", "Dumbbell", "Kettlebell", "DB/KB", "Cable", "Machine", "Smith Machine", "Trap Bar", "EZ Bar",
-            "Band", "Landmine", "Plate", "Suspension Trainer", "Medicine Ball", "Rings"]
+            "Band", "Landmine", "Plate", "Suspension Trainer", "Medicine Ball", "Rings", "Sandbag"]
 
 # How a set is counted: an alternative is counted the same way (a hold never stands in for reps).
 COUNTED = {"weight_reps": "reps", "assisted_reps": "reps", "weighted_reps": "reps", "reps": "reps", "time": "time",

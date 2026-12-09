@@ -1,6 +1,6 @@
 This repository holds two kinds of work under two licences.
 
-1. The exercise list: exercises.json, exercises.txt, exercises.schema.json, the data in
+1. The exercise list: exercises.json, exercises.txt, exercises.schema.json, mappings/, the data in
    tools/data/, and the documents (README.md, CONVENTIONS.md, CHANGELOG.md).
 
    Copyright (c) 2026 Wavio. Licensed under the Creative Commons Attribution-ShareAlike 4.0

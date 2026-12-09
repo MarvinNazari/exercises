@@ -17,7 +17,7 @@ entries read as one list. `tools/check.py` enforces what a script can; a reviewe
   Lat Pulldown (Cable), Leg Press (Machine).
 - The bracket names what carries the load, always, from: Barbell, Dumbbell, Kettlebell, Cable,
   Machine, Smith Machine, Trap Bar, EZ Bar, Band, Landmine, Plate, Suspension Trainer, Medicine Ball,
-  Rings. Bench, mat, box, bar and ball are never in brackets.
+  Rings, Sandbag. Bench, mat, box, bar and ball are never in brackets.
 - One exercise done the same with a dumbbell or a kettlebell (the weight only sits in the hand,
   on the chest or on a knee) is one entry, bracket `(DB/KB)`, both in its equipment and both old
   names as aliases: Goblet Squat, Single-Leg Deadlift, calf raises. Keep two where the implement

@@ -12,7 +12,7 @@ import library  # noqa: E402
 import merge  # noqa: E402
 import wger_new  # noqa: E402
 
-SAMPLE = ["squats", "chin-tuck", "romanian-deadlift", "lateral-raises", "leg-press", "benchpress-dumbbells",
+SAMPLE = ["deadlifts", "chin-tuck", "romanian-deadlift", "lateral-raises", "leg-press", "benchpress-dumbbells",
           "plank", "lat-pull-down-straight-back", "trap-bar-deadlift", "kettlebell-swing", "facepull",
           "dumbbell-hip-thrust", "1-arm-half-kneeling-lat-pulldown", "dumbbell-goblet-squat", "step-down",
           "copenhagen-dip", "cable-tibialis-raise", "burpees", "bulgarian-split-squat", "seated-hip-adduction"]
