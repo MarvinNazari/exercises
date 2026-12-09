@@ -180,5 +180,7 @@ The list (`exercises.json`, `exercises.txt`, the schema and the documents) is ©
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It is built on the exercise data of
 [wger](https://wger.de) (CC BY-SA 4.0): the starting list of exercises and many names and aliases come
 from it. The how-tos are written for this list. Credit both when you use it, for example: "Exercise
-list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". `hevy.json` is part of the list. The scripts in `tools/`
+list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". `hevy.json` is part of the list; its first version
+was made by Jae ([@agiantwhale](https://github.com/agiantwhale)) for
+[workoutcontext](https://github.com/agiantwhale/workoutcontext). The scripts in `tools/`
 are MIT. See [LICENSE](LICENSE).
