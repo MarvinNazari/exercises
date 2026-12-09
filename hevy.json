@@ -1,7 +1,7 @@
 {
  "format": 1,
  "source": "Hevy's built-in exercise templates, keyed by exercise_template_id, matched to exercises.json",
- "credit": "Started from the map Jae made for workoutcontext (github.com/agiantwhale/workoutcontext, MIT, (c) Jae); checked and kept in step with the list by Wavio",
+ "licence": "Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.",
  "templates": {
   "018ADC12":{"id":"pendelay-rows","title":"Pendlay Row (Barbell)"},
   "01A35BF9":{"id":"biceps-curls-with-sz-bar","title":"EZ Bar Biceps Curl"},

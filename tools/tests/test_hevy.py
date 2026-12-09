@@ -16,7 +16,7 @@ LIB = {"exercises": [
 
 
 def file(**templates):
-    return {"format": 1, "source": "Hevy templates", "credit": "Jae", "templates": templates}
+    return {"format": 1, "source": "Hevy templates", "licence": "CC BY-SA 4.0", "templates": templates}
 
 
 class Problems(unittest.TestCase):

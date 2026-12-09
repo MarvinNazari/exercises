@@ -6,8 +6,8 @@ Notes for the next release go under "Unreleased"; `tools/release.py` adds the re
 
 ## Unreleased
 
-- `hevy.json`: Hevy's built-in exercise templates matched to the list's ids, started from Jae's
-  map for workoutcontext. Checked against the list by `tools/hevy.py` and before every release.
+- `hevy.json`: Hevy's built-in exercise templates matched to the list's ids, started from the map
+  Jae made for workoutcontext, with thanks. Checked against the list by `tools/hevy.py` and before every release.
 - 84 exercises from Hevy's built-in list that had no entry, so every Hevy strength exercise has an
   id; seven more are names (aliases) of entries already here. Hevy's names are aliases where they
   differ from ours.

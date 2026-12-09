@@ -137,7 +137,7 @@ show the entry without it.
 list, for importing workouts from Hevy:
 
 ```json
-{"format": 1, "source": "...", "credit": "...", "templates": {
+{"format": 1, "source": "...", "licence": "...", "templates": {
   "79D0BB3A": {"id": "bench-press", "title": "Bench Press (Barbell)"},
   "0A1B2C3D": {"id": "...", "title": "...", "implements": 1}
 }}
@@ -177,7 +177,5 @@ The list (`exercises.json`, `exercises.txt`, the schema and the documents) is ©
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It is built on the exercise data of
 [wger](https://wger.de) (CC BY-SA 4.0): the starting list of exercises and many names and aliases come
 from it. The how-tos are written for this list. Credit both when you use it, for example: "Exercise
-list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". `hevy.json` started from
-the map Jae made for [workoutcontext](https://github.com/agiantwhale/workoutcontext) (MIT, © Jae),
-checked and kept in step with the list here. The scripts in `tools/`
+list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". `hevy.json` is part of the list. The scripts in `tools/`
 are MIT. See [LICENSE](LICENSE).

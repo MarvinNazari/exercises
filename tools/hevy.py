@@ -19,7 +19,7 @@ import library
 
 FILE = library.ROOT / "hevy.json"
 TEMPLATE_ID = re.compile(r"^[0-9A-Z]{8}$")
-HEADER = ("format", "source", "credit", "templates")
+HEADER = ("format", "source", "licence", "templates")
 
 
 def load(path=FILE):
@@ -41,7 +41,7 @@ def problems(hevy, lib):
     found = []
     if hevy.get("format") != 1:
         found.append("hevy.json: format must be 1")
-    for key in ("source", "credit"):
+    for key in ("source", "licence"):
         if not isinstance(hevy.get(key), str) or not hevy[key].strip():
             found.append(f"hevy.json: {key} is missing")
     templates = hevy.get("templates")
