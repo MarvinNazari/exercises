@@ -11,6 +11,8 @@ use under CC BY-SA 4.0.
   Endurance sessions and retired exercises are left out.
 - [exercises.schema.json](https://wavio.co/exercises/exercises.schema.json): the JSON Schema, one
   for every format.
+- [hevy.json](https://wavio.co/exercises/hevy.json): Hevy's built-in exercise templates matched to
+  these ids (see [Hevy templates](#hevy-templates)).
 - [CHANGELOG.md](CHANGELOG.md): what each release added, retired, renamed or changed.
 - [CONVENTIONS.md](CONVENTIONS.md): the rules every entry follows.
 
@@ -129,6 +131,26 @@ show the entry without it.
 - Look exercises up by `id`. Show retired ones when a saved workout names them; offer only live ones
   for new workouts.
 
+## Hevy templates
+
+`hevy.json` maps Hevy's built-in exercise templates, by their `exercise_template_id`, to ids in this
+list, for importing workouts from Hevy:
+
+```json
+{"format": 1, "source": "...", "credit": "...", "templates": {
+  "79D0BB3A": {"id": "bench-press", "title": "Bench Press (Barbell)"},
+  "0A1B2C3D": {"id": "...", "title": "...", "implements": 1}
+}}
+```
+
+- A template is in the file only when it is the same exercise as the entry: same movement, same
+  equipment, same variant. One that isn't there has no such entry; show it by Hevy's title.
+- `title` is Hevy's name for the template, for reading the file. Take the name, `measure` and
+  `per_side` from the list's entry.
+- Hevy logs the combined weight of a set (both dumbbells). Divide it by the entry's `implements`, or
+  by the template's own `implements` when it has one (one kettlebell on an entry for two dumbbells).
+- It changes with the list and is checked against it before every release.
+
 ## Contributing
 
 Open an issue for a missing exercise, a wrong muscle or measure, or a how-to that reads wrong. Pull
@@ -143,7 +165,7 @@ requests are welcome:
   `revision`, `exercises.txt` and the changelog's released entries alone, and may add notes under
   "Unreleased" in CHANGELOG.md.
 
-`tools/` holds the scripts: `check.py` (every rule), `alternatives.py` (ranks alternatives),
+`tools/` holds the scripts: `check.py` (every rule), `hevy.py` (checks `hevy.json`), `alternatives.py` (ranks alternatives),
 `merge.py` (folds a draft in), `wger_new.py` (finds new exercises in wger), `release.py`, `page.py`
 (a review page for a draft) and `schema.py`. `tools/data/` holds the wger id table, the exercises
 taken out before the first release, the most used exercises, and an illustrations table that is
@@ -155,5 +177,7 @@ The list (`exercises.json`, `exercises.txt`, the schema and the documents) is ©
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It is built on the exercise data of
 [wger](https://wger.de) (CC BY-SA 4.0): the starting list of exercises and many names and aliases come
 from it. The how-tos are written for this list. Credit both when you use it, for example: "Exercise
-list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". The scripts in `tools/`
+list by Wavio (wavio.co/exercises), built on wger (wger.de), CC BY-SA 4.0". `hevy.json` started from
+the map Jae made for [workoutcontext](https://github.com/agiantwhale/workoutcontext) (MIT, © Jae),
+checked and kept in step with the list here. The scripts in `tools/`
 are MIT. See [LICENSE](LICENSE).

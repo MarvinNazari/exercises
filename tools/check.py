@@ -28,6 +28,7 @@ import sys
 import time
 import urllib.request
 
+import hevy
 import library
 import lists
 import schema as schema_tool
@@ -306,6 +307,8 @@ def main(argv=None):
     texts = wger_texts(extra) if args.wger else None
     p = run(lib, released, texts, only, path=None if args.draft else library.FILE)
     p += schema_problems(lib)
+    if not args.draft and hevy.FILE.exists():
+        p += hevy.problems(hevy.load(), lib) + hevy.layout_problems()
     live = sum(1 for e in lib["exercises"] if not e.get("retired"))
     print("\n".join(p) if p else "clean")
     print(f"{len(lib['exercises'])} exercises ({live} live, {len(lib['exercises']) - live} retired)"

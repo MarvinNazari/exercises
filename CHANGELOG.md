@@ -4,6 +4,11 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
+## Unreleased
+
+- `hevy.json`: Hevy's built-in exercise templates matched to the list's ids, started from Jae's
+  map for workoutcontext. Checked against the list by `tools/hevy.py` and before every release.
+
 ## 2026-12-07.2
 
 - Five dumbbell entries also take a kettlebell and are named `(DB/KB)`: Bear Crawl Pull-Through,
