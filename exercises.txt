@@ -1,4 +1,4 @@
-# Exercise list, 2026-12-09: 848 exercises.
+# Exercise list, 2026-12-10: 851 exercises.
 # Strength workouts that name these ids: https://wavio.co/cadence/strength-format/
 # Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.
 # Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.
@@ -545,7 +545,10 @@ plank-to-elbow-extension	Plank Up-Down	abs	reps	per_side
 plank-with-alternating-leg-lift	Plank Leg Lift	legs	reps	per_side
 plantarflexion-stretch-with-band	Ankle Plantarflexion Stretch (Band)	calves	time	per_side
 plate-curl	Bicep Curl (Plate)	arms	weight_reps	
+plate-loaded-chest-press	Plate-Loaded Chest Press (Machine)	chest	weight_reps	
 plate-loaded-lat-pulldown	Plate-Loaded Lat Pulldown (Machine)	back	weight_reps	
+plate-loaded-seated-row	Plate-Loaded Seated Row (Machine)	back	weight_reps	
+plate-loaded-shoulder-press	Plate-Loaded Shoulder Press (Machine)	shoulders	weight_reps	
 plate-neck-extension	Neck Extension (Plate)	back	weight_reps	
 plate-pinch-hold	Pinch Hold (Plate)	arms	weight_time	per_side
 plate-press	Press-Out (Plate)	chest	weight_reps	
