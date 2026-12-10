@@ -4,6 +4,11 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
+## 2026-12-10.5
+
+- Added: `band-standing-hip-abduction` (Standing Hip Abduction (Band)).
+- Edited 1 other entry (how-to, muscles, aliases, alternatives or other fields).
+
 ## 2026-12-10.4
 
 - `mappings/garmin.json`: Garmin's strength exercises, as FIT files number them, matched to the list's
