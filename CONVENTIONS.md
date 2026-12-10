@@ -82,6 +82,9 @@ Reference lists disagree often; this rule decides.
 
 - Primary: the 1 to 3 the exercise is for. Secondary: others that work hard, not every stabiliser.
   Stretches list what they stretch. From `MUSCLES` in `tools/lists.py`.
+- Forearms are secondary where grip holds the whole load: deadlifts, shrugs and hanging from a bar with
+  full bodyweight. Not on rows, pulldowns or assisted pull-ups. Traps are secondary on every deadlift
+  from the floor with both legs.
 - Category follows the primary muscles (traps → back, glutes and hamstrings → legs). `cardio` is
   circuit moves and cardio machines; `endurance` is whole runs, rides, walks, swims and swim drills,
   which a strength picker leaves out.
