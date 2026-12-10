@@ -147,7 +147,8 @@ importing that app's workouts:
 - `mappings/garmin.json`: Garmin's exercises, by the two numbers a FIT file's set holds,
   `"<exercise_category>:<exercise_name>"`. Category 0 and exercise 1 are `"0:1"`, the bench press. A
   set's category and exercise are lists, the watch's guesses in order; look up the first. One that
-  isn't in the file gets its name from the FIT profile.
+  isn't in the file gets its name from the FIT profile, in Garmin's
+  [SDK](https://github.com/garmin/fit-javascript-sdk/blob/main/src/profile.js).
 
 ```json
 {"format": 1, "source": "...", "licence": "...", "exercises": {
@@ -163,6 +164,7 @@ importing that app's workouts:
   weight of a set (both dumbbells), so divide it by `implements`.
 - Garmin's exercises seldom name a machine or the number of dumbbells. They are matched to the version
   its name describes, and left out where it could be several.
+- `tools/garmin_new.py` reads Garmin's own table and lists what it added since the mapping was checked.
 - The files change with the list and are checked against it before every release.
 
 Thanks to Jae ([@agiantwhale](https://github.com/agiantwhale)) for the first version of the Hevy map,

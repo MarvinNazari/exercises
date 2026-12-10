@@ -21,6 +21,9 @@ turn down a file that drops one.
    muscle or equipment id has no value of ours: map it in `wger_new.py`'s `WGER_` tables.
    `python3 tools/wger_new.py crossref` lists names two other public lists have and we don't: prompts
    to look, never a source. A request from a person (a missing exercise) skips this step.
+   `python3 tools/garmin_new.py` lists the exercises Garmin added since `mappings/garmin.json` was last
+   checked; add the exact matches to the mapping, then run it with `seen`. After new entries of ours,
+   `garmin_new.py unmatched` shows which older ones may now have a match.
 3. **Triage** each candidate before anyone writes: keep it, merge it into an existing entry (its name
    becomes an alias there), or drop it (CONVENTIONS.md, New, merged or dropped). Record a wger
    exercise you merge or drop with `python3 tools/wger_new.py skip <wger id> "merged into <id>"` or
