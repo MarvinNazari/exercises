@@ -4,11 +4,12 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
-## Unreleased
+## 2026-12-10.3
 
 - New category: `full-body`, for lifts where legs and upper body move the weight together, and for
   carries and sled pulls. 32 exercises move to it from `legs`, `shoulders`, `back` and `abs`. Their
   muscles are unchanged.
+- Edited 32 other entries (how-to, muscles, aliases, alternatives or other fields).
 
 ## 2026-12-10.2
 
