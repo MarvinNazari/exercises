@@ -84,8 +84,9 @@ out rather than written as `null` or `false`.
 | `alternatives` | ids | Optional. Up to 8 live exercises that can stand in for this one, best first. |
 | `how_to` | string | Markdown in three paragraphs: `**Setup.**`, `**Movement.**` and `**Keep steady.**` |
 
-**Categories:** `arms`, `legs`, `abs`, `chest`, `back`, `shoulders`, `calves`, `cardio` (circuit
-moves and cardio machines), `endurance` (whole runs, rides, walks and swims; a strength picker leaves
+**Categories:** `arms`, `legs`, `abs`, `chest`, `back`, `shoulders`, `calves`, `full-body` (lifts
+where legs and upper body move the weight together, and loaded carries), `cardio` (circuit moves and
+cardio machines), `endurance` (whole runs, rides, walks and swims; a strength picker leaves
 them out).
 
 **Measures:**

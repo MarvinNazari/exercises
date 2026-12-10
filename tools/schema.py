@@ -24,7 +24,7 @@ FIELDS = {
     "aliases": ({"type": "array", "items": {"type": "string"}},
                 "Other names: older names, merged copies' names, common names and abbreviations. May be empty."),
     "category": ({"enum": lists.CATEGORIES},
-                 "Body area. cardio is circuit moves and cardio machines; endurance is whole runs, rides, walks "
+                 "Body area. full-body is lifts by the legs and upper body together, and carries; cardio is circuit moves and cardio machines; endurance is whole runs, rides, walks "
                  "and swims."),
     "muscles": ({"type": "array", "minItems": 1, "items": {"enum": lists.MUSCLES}},
                 "Primary muscles, the one to three the exercise is for."),
