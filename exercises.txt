@@ -66,7 +66,7 @@ band-squat	Squat (Band)	legs	reps
 band-standing-hip-abduction	Standing Hip Abduction (Band)	legs	reps	per_side
 band-straight-arm-pulldown	Straight-Arm Pulldown (Band)	back	reps	
 band-terminal-knee-extension	Terminal Knee Extension (Band)	legs	reps	per_side
-band-triceps-extension	Triceps Extension (Band)	arms	reps	
+band-triceps-extension	Triceps Pushdown (Band)	arms	reps	
 band-triceps-kickback	Triceps Kickback (Band)	arms	reps	
 band-trunk-rotation	Trunk Rotation (Band)	abs	reps	per_side
 band-upright-row	Upright Row (Band)	shoulders	reps	
@@ -139,7 +139,7 @@ bodyweight-biceps-curl	Bodyweight Bicep Curl	arms	reps
 bodyweight-hip-thrust	Bodyweight Hip Thrust	legs	reps	
 bodyweight-squat	Bodyweight Squat	legs	reps	
 box-handstand-push-up	Box Pike Push-Up	shoulders	reps	
-box-jump-over	Box Jump Over	cardio	reps	
+box-jump-over	Box Jump Over	legs	reps	
 box-jumps	Box Jump	legs	reps	
 box-squat	Box Squat (Barbell)	legs	weight_reps	
 boxing	Heavy Bag Work	cardio	time	
@@ -429,7 +429,7 @@ high-incline-smith-machine-press	High-Incline Press (Smith Machine)	chest	weight
 high-knee-skip	High Knee Skip	cardio	distance_time	
 high-knees	High Knees	cardio	time	
 high-plank	High Plank	abs	time	
-high-pull	High Pull (Barbell)	shoulders	weight_reps	
+high-pull	High Pull (Barbell)	full-body	weight_reps	
 high-row	Single-Arm High Row (Cable)	back	weight_reps	per_side
 hindu-pushups	Hindu Push-Up	chest	reps	
 hindu-squats	Hindu Squat	legs	reps	
