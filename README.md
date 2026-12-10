@@ -16,6 +16,8 @@ It is maintained by Wavio and free to use under CC BY-SA 4.0.
   for every format.
 - [mappings/hevy.json](https://wavio.co/exercises/mappings/hevy.json): Hevy's exercise ids matched to
   these ids (see [Mappings](#mappings)).
+- [mappings/garmin.json](https://wavio.co/exercises/mappings/garmin.json): the exercise numbers in Garmin's
+  FIT files matched to these ids.
 - [CHANGELOG.md](CHANGELOG.md): what each release added, retired, renamed or changed.
 - [CONVENTIONS.md](CONVENTIONS.md): the rules every entry follows.
 
@@ -109,7 +111,8 @@ them out).
 **Equipment:** `barbell`, `dumbbell`, `kettlebell`, `cable`, `machine`, `smith-machine`, `trap-bar`,
 `ez-bar`, `bench`, `incline-bench`, `pull-up-bar`, `resistance-band`, `swiss-ball`, `gym-mat`, `plate`,
 `landmine`, `suspension-trainer`, `bodyweight`, `medicine-ball`, `plyo-box`, `ab-wheel`, `jump-rope`,
-`battle-rope`, `sled`, `foam-roller`, `dip-station`, `roman-chair`, `rings`, `hangboard`, `sandbag`.
+`battle-rope`, `sled`, `foam-roller`, `dip-station`, `roman-chair`, `rings`, `hangboard`, `sandbag`,
+`tire`, `sledgehammer`.
 
 **Patterns:** `vertical-pull`, `horizontal-pull`, `horizontal-push`, `vertical-push`, `dip`, `squat`,
 `lunge`, `hinge`, `chest-fly`, `shoulder-raise`, `shoulder-extension`, `rotator-cuff`, `scapular`,
@@ -138,8 +141,13 @@ show the entry without it.
 ## Mappings
 
 `mappings/` holds one file per app, matching the app's own exercise ids to ids in this list, for
-importing that app's workouts. Today there is one, `mappings/hevy.json`: Hevy's built-in exercise
-templates, by their `exercise_template_id`.
+importing that app's workouts:
+
+- `mappings/hevy.json`: Hevy's built-in exercise templates, by their `exercise_template_id`.
+- `mappings/garmin.json`: Garmin's exercises, by the two numbers a FIT file's set holds,
+  `"<exercise_category>:<exercise_name>"`. Category 0 and exercise 1 are `"0:1"`, the bench press. A
+  set's category and exercise are lists, the watch's guesses in order; look up the first. One that
+  isn't in the file gets its name from the FIT profile.
 
 ```json
 {"format": 1, "source": "...", "licence": "...", "exercises": {
@@ -153,6 +161,8 @@ templates, by their `exercise_template_id`.
   such entry; show it by the app's own name.
 - Take the name, `measure`, `per_side` and `implements` from the list's entry. Hevy logs the combined
   weight of a set (both dumbbells), so divide it by `implements`.
+- Garmin's exercises seldom name a machine or the number of dumbbells. They are matched to the version
+  its name describes, and left out where it could be several.
 - The files change with the list and are checked against it before every release.
 
 Thanks to Jae ([@agiantwhale](https://github.com/agiantwhale)) for the first version of the Hevy map,

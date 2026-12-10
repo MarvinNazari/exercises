@@ -195,7 +195,9 @@
               "roman-chair",
               "rings",
               "hangboard",
-              "sandbag"
+              "sandbag",
+              "tire",
+              "sledgehammer"
             ]
           },
           "description": "Every piece of equipment used; bodyweight when nothing else."

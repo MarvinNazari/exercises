@@ -16,7 +16,8 @@ MUSCLES = ["biceps", "triceps", "forearms", "shoulders", "chest", "lats", "traps
 EQUIPMENT = ["barbell", "dumbbell", "kettlebell", "cable", "machine", "smith-machine", "trap-bar", "ez-bar",
              "bench", "incline-bench", "pull-up-bar", "resistance-band", "swiss-ball", "gym-mat", "plate",
              "landmine", "suspension-trainer", "bodyweight", "medicine-ball", "plyo-box", "ab-wheel", "jump-rope",
-             "battle-rope", "sled", "foam-roller", "dip-station", "roman-chair", "rings", "hangboard", "sandbag"]
+             "battle-rope", "sled", "foam-roller", "dip-station", "roman-chair", "rings", "hangboard", "sandbag",
+             "tire", "sledgehammer"]
 
 MEASURES = ["weight_reps", "assisted_reps", "weighted_reps", "reps", "time", "weight_time", "distance_time",
             "weight_distance"]
