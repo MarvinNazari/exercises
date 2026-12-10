@@ -87,10 +87,11 @@ Reference lists disagree often; this rule decides.
   from the floor with both legs.
 - Category follows the primary muscles (traps → back, glutes and hamstrings → legs).
   `full-body` is a lift where legs and upper body move the weight together (cleans, snatches, jerks,
-  thrusters, high pulls, get-ups), and carries and sled pulls. Deadlifts, swings and overhead squats
-  stay legs: the arms only hold. `cardio` is
-  circuit moves and cardio machines; `endurance` is whole runs, rides, walks, swims and swim drills,
-  which a strength picker leaves out.
+  thrusters, high pulls, get-ups), and carries and sled pulls hand over hand. Deadlifts, swings and
+  overhead squats stay legs: the arms only hold (the American swing, lifted overhead, is full-body).
+  A push press stays shoulders. `cardio` is circuit moves, sled pushes and drags, and cardio
+  machines; `endurance` is whole runs, rides, walks, swims and swim drills, which a strength picker
+  leaves out.
 - Equipment is every piece used, never empty (bodyweight when nothing else); machines say machine,
   cable stations cable. From `EQUIPMENT` in `tools/lists.py`.
 

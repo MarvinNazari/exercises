@@ -4,6 +4,14 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
+## Unreleased
+
+- A review of the 95 exercises added in 2026-12-10.4 and .5, and of the Garmin mapping.
+- `high-pull` moves to `full-body`, `box-jump-over` to `legs`.
+- `band-triceps-extension` is now named Triceps Pushdown (Band); the old name stays as an alias.
+- Aliases that meant another exercise are gone, and six how-tos are corrected.
+- `mappings/garmin.json`: five matches removed (582 left) and one moved to the barbell version.
+
 ## 2026-12-10.5
 
 - Added: `band-standing-hip-abduction` (Standing Hip Abduction (Band)).
