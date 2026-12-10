@@ -4,13 +4,14 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
-## Unreleased
+## 2026-12-10.2
 
 - Secondary muscles made consistent between similar exercises. Traps: the dumbbell, kettlebell and
   band deadlifts, as on the barbell ones. Forearms: the stiff-leg, kickstand, single-leg and sumo
   deadlifts that lacked them, and the exercises done hanging from a bar (pull-ups, chin-ups, hanging
   leg raises, toes-to-bar, muscle-up, front lever). Assisted pull-ups, rows and pulldowns are
   unchanged.
+- Edited 32 other entries (how-to, muscles, aliases, alternatives or other fields).
 
 ## 2026-12-10.1
 
