@@ -4,6 +4,17 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
+## Unreleased
+
+- `mappings/garmin.json`: Garmin's strength exercises, as FIT files number them, matched to the list's
+  ids. 587 of Garmin's exercises map to 462 of ours. The key is `"<exercise_category>:<exercise_name>"`,
+  the two numbers a recorded set holds. Exercises without an exact match are left out.
+- 94 new exercises, found while matching: more band, single-arm, weighted and hanging versions, jumps,
+  medicine ball, sandbag, sled and battle rope work, Tire Flip, Double Under and Ring Muscle-Up.
+- New equipment: `tire` and `sledgehammer`.
+- New groups: `single-arm-press`, `medicine-ball-throw` and `floor-to-shoulder`; and, split from full
+  ones, `single-leg-calf-raise`, `glute-bridge`, `knee-tuck`, `box-jump`, `sled` and `battle-rope`.
+
 ## 2026-12-10.3
 
 - New category: `full-body`, for lifts where legs and upper body move the weight together, and for
