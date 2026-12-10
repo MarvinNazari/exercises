@@ -4,6 +4,14 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
+## Unreleased
+
+- Plate-loaded machines are their own exercises where both kinds are common: Plate-Loaded Seated Row,
+  Chest Press and Shoulder Press (Machine). The same number is a different load on a plate-loaded
+  machine and on one with a stack or a motor, so each keeps its own history. The iso-lateral and
+  leverage names moved to them as aliases, and `mappings/hevy.json` now maps Hevy's Iso-Lateral Row,
+  Iso-Lateral Low Row, Iso-Lateral Chest Press and Shoulder Press (Machine Plates) to them.
+
 ## 2026-12-09.1
 
 - `mappings/hevy.json`: Hevy's exercise ids matched to the list's ids, started from the map

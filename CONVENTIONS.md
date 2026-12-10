@@ -140,6 +140,8 @@ main muscles with the same kind of movement, in any equipment, angle or level. S
 ## New, merged or dropped
 
 - Keep a real variant (incline, close-grip, single-arm, a different implement) as its own exercise.
+- A plate-loaded machine and a machine with a weight stack or a motor are two exercises, `Plate-Loaded
+  … (Machine)` and `… (Machine)`: the same number is a different load on each. Brands of one kind merge.
 - Merge: the same movement with the same equipment under another name, left/right twins, brand
   machines, non-English copies, tempo or pause variants of a lift that has no separate use. The
   copy's name becomes an alias of the kept exercise.
