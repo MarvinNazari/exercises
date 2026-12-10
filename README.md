@@ -1,9 +1,12 @@
 # Exercise list
 
-A list of strength, mobility and conditioning exercises in one JSON file, each with a stable id,
-a name, its muscles, equipment, how a set is measured, a short how-to and the exercises that can
-stand in for it. It is maintained by Wavio, used by [Cadence](https://wavio.co/cadence), and free to
-use under CC BY-SA 4.0.
+The exercise list behind [Cadence](https://wavio.co/cadence), an iPhone app for your
+[intervals.icu](https://intervals.icu) training
+([Download on the App Store](https://apps.apple.com/app/id6811872692)).
+
+Strength, mobility and conditioning exercises in one JSON file, each with a stable id, a name, its
+muscles, equipment, how a set is measured, a short how-to and the exercises that can stand in for it.
+It is maintained by Wavio and free to use under CC BY-SA 4.0.
 
 - [exercises.json](https://wavio.co/exercises/exercises.json): the list.
 - [exercises.txt](https://wavio.co/exercises/exercises.txt): one exercise per line (id, name,
