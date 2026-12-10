@@ -85,7 +85,10 @@ Reference lists disagree often; this rule decides.
 - Forearms are secondary where grip holds the whole load: deadlifts, shrugs and hanging from a bar with
   full bodyweight. Not on rows, pulldowns or assisted pull-ups. Traps are secondary on every deadlift
   from the floor with both legs.
-- Category follows the primary muscles (traps → back, glutes and hamstrings → legs). `cardio` is
+- Category follows the primary muscles (traps → back, glutes and hamstrings → legs).
+  `full-body` is a lift where legs and upper body move the weight together (cleans, snatches, jerks,
+  thrusters, high pulls, get-ups), and carries and sled pulls. Deadlifts, swings and overhead squats
+  stay legs: the arms only hold. `cardio` is
   circuit moves and cardio machines; `endurance` is whole runs, rides, walks, swims and swim drills,
   which a strength picker leaves out.
 - Equipment is every piece used, never empty (bodyweight when nothing else); machines say machine,

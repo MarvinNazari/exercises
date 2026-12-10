@@ -7,7 +7,7 @@ could not ignore it; see README.md.
 
 FORMAT = 1
 
-CATEGORIES = ["arms", "legs", "abs", "chest", "back", "shoulders", "calves", "cardio", "endurance"]
+CATEGORIES = ["arms", "legs", "abs", "chest", "back", "shoulders", "calves", "full-body", "cardio", "endurance"]
 
 MUSCLES = ["biceps", "triceps", "forearms", "shoulders", "chest", "lats", "traps", "lower-back", "abs", "obliques",
            "glutes", "quads", "hamstrings", "adductors", "abductors", "hip-flexors", "calves", "neck", "brachialis",

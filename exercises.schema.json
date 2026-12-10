@@ -94,10 +94,11 @@
             "back",
             "shoulders",
             "calves",
+            "full-body",
             "cardio",
             "endurance"
           ],
-          "description": "Body area. cardio is circuit moves and cardio machines; endurance is whole runs, rides, walks and swims."
+          "description": "Body area. full-body is lifts by the legs and upper body together, and carries; cardio is circuit moves and cardio machines; endurance is whole runs, rides, walks and swims."
         },
         "muscles": {
           "type": "array",
