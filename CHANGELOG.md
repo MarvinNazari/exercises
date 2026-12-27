@@ -4,9 +4,11 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
-## Unreleased
+## 2026-12-27.1
 
 - `single-leg-pogo-jump` gains the aliases Single-Leg Hop and Single Leg Hops.
+- Added: `single-leg-balance` (Single-Leg Balance), `single-leg-bent-knee-calf-raise` (Single-Leg Bent-Knee Calf Raise).
+- Edited 7 other entries (how-to, muscles, aliases, alternatives or other fields).
 
 ## 2026-12-10.6
 

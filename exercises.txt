@@ -1,4 +1,4 @@
-# Exercise list, 2026-12-10: 946 exercises.
+# Exercise list, 2026-12-27: 948 exercises.
 # Strength workouts that name these ids: https://wavio.co/cadence/strength-format/
 # Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.
 # Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.
@@ -757,8 +757,10 @@ single-arm-overhead-dumbbell-triceps-extension	Single-Arm Overhead Triceps Exten
 single-arm-plank-to-row	Single-Arm Plank Row (Kettlebell)	back	weight_reps	per_side
 single-arm-preacher-curl	Single-Arm Preacher Curl (Dumbbell)	arms	weight_reps	per_side
 single-arm-push-press	Single-Arm Push Press (DB/KB)	shoulders	weight_reps	per_side
+single-leg-balance	Single-Leg Balance	legs	time	per_side
 single-leg-balance-with-eyes-closed	Single-Leg Balance with Eyes Closed	legs	time	per_side
 single-leg-balance-with-kettlebell-circles	Single-Leg Around-the-Body Pass (Kettlebell)	legs	weight_reps	per_side
+single-leg-bent-knee-calf-raise	Single-Leg Bent-Knee Calf Raise	calves	reps	per_side
 single-leg-bosu-balance	Single-Leg Half-Ball Balance	legs	time	per_side
 single-leg-deadlift-with-dumbbell	Single-Leg Deadlift (DB/KB)	legs	weight_reps	per_side
 single-leg-extension	Single-Leg Extension (Machine)	legs	weight_reps	per_side
