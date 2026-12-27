@@ -4,6 +4,10 @@ Each release of `exercises.json`, newest first: the ids added, retired and renam
 whose `measure`, `per_side` or `implements` changed. A release is tagged `<generated>.<revision>`.
 Notes for the next release go under "Unreleased"; `tools/release.py` adds the rest.
 
+## Unreleased
+
+- `single-leg-pogo-jump` gains the aliases Single-Leg Hop and Single Leg Hops.
+
 ## 2026-12-10.6
 
 - A review of the 95 exercises added in 2026-12-10.4 and .5, and of the Garmin mapping.
