@@ -1,4 +1,4 @@
-# Exercise list, 2026-12-27: 948 exercises.
+# Exercise list, 2026-12-29: 949 exercises.
 # Strength workouts that name these ids: https://wavio.co/cadence/strength-format/
 # Tab-separated: id, name, category, measure, and per_side or implements=2 where they apply.
 # Exercise library by Wavio (https://wavio.co/exercises/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Built on wger's exercise data (https://wger.de), CC BY-SA 4.0.
@@ -713,6 +713,7 @@ seated-shoulder-extension-stretch	Seated Shoulder Extension Stretch	chest	time
 seated-w-curl	Seated W Curl (Dumbbell)	arms	weight_reps	implements=2
 serratus-wall-slide-stretch	Serratus Wall Slide	shoulders	reps	
 shinbox-ir-stretch	Shinbox Internal Rotation Stretch	legs	time	per_side
+short-foot-hold	Short Foot Hold	calves	time	per_side
 shotgun-row	Shotgun Row (Cable)	back	weight_reps	per_side
 shoulder-dislocates	Shoulder Pass-Through (Band)	shoulders	reps	
 shoulder-dumbbell-pendular-exercise	Shoulder Pendulum (Dumbbell)	shoulders	weight_time	per_side
